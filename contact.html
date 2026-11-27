@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>联系我们 - 华股网</title>
+<meta name="description" content="联系华股网：商务合作、投稿、反馈与纠错。">
+<link rel="canonical" href="https://www.huastock.com/contact">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="联系我们 - 华股网">
+<meta property="og:description" content="联系华股网：商务合作、投稿、反馈与纠错。">
+<meta property="og:url" content="https://www.huastock.com/contact">
+<meta property="og:image" content="https://www.huastock.com/assets/img/og-cover.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="/assets/img/logo-mark.svg">
+<link rel="apple-touch-icon" href="/assets/img/icon-192.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/assets/css/main.css">
+</head>
+<body>
+<noscript><div class="noscript-msg">华股网建议开启 JavaScript 以获得完整体验（行情、评论与视频功能）。</div></noscript><div class="topbar"><div class="wrap">
+<span class="date" id="today-date"></span>
+<span class="market-chip" id="market-chip"><span class="market-dot"></span><span class="market-txt">休市</span></span>
+<div class="top-quotes" id="top-quotes" aria-label="指数行情"></div>
+</div></div><header class="masthead"><div class="wrap">
+<div class="brand">
+  <a href="/" aria-label="华股网首页"><svg class="brand-mark" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="华股网标志"><rect x="2" y="2" width="44" height="44" rx="6" fill="#b3271e"/><path d="M12 30 L20 30 L20 22 L28 22 L28 34 L36 34" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="square"/><rect x="16.5" y="12" width="5" height="12" fill="#fff"/><rect x="24.5" y="28" width="5" height="8" fill="#fff"/></svg></a>
+  <div class="brand-text"><a href="/" class="brand-name">华股网</a><span class="brand-en">HUASTOCK · 理性观察 · 价值参考</span></div>
+</div>
+<div class="masthead-right">
+  <form class="search-box" action="/search" method="get" role="search"><input type="search" name="q" placeholder="搜索资讯、公司、关键词" aria-label="站内搜索"><button type="submit">搜索</button></form>
+  <a class="mh-link" href="/about">关于我们</a>
+</div>
+</div></header>
+<nav class="navbar"><div class="wrap"><nav><a href="/" >首页</a><a href="/channel/strategy" >策略研判</a><a href="/channel/company" >公司观察</a><a href="/channel/industry" >行业纵深</a><a href="/channel/macro" >宏观政策</a><a href="/channel/fund" >基金理财</a><a href="/channel/global" >环球市场</a><a href="/channel/edu" >投资课堂</a><a href="/videos" >视频解盘</a><a href="/qa" >问答</a><a href="/contact" class="on">联系我们</a></nav></div></nav><main><div class="wrap">
+    <div class="page-head"><h1>联系我们</h1><span class="desc">合作、投稿、反馈与投诉</span></div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <h2>联系方式</h2>
+        <div class="ci-row"><span class="k">商务合作</span><span class="v">contact@huastock.com</span></div>
+        <div class="ci-row"><span class="k">内容投稿</span><span class="v">tougao@huastock.com</span></div>
+        <div class="ci-row"><span class="k">读者反馈</span><span class="v">feedback@huastock.com</span></div>
+        <div class="ci-row"><span class="k">工作时间</span><span class="v">周一至周五 9:00 - 18:00（法定节假日除外）</span></div>
+        <div class="ci-row"><span class="k">办公地址</span><span class="v">上海市浦东新区（示例地址，详见关于页）</span></div>
+        <h2 style="margin-top:24px">常见问题</h2>
+        <div class="ci-row"><span class="k">投稿</span><span class="v">3000字以内的深度分析优先，请附上联系方式与过往作品。</span></div>
+        <div class="ci-row"><span class="k">内容纠错</span><span class="v">正文页底部留言注明即可，编辑部每日核对。</span></div>
+        <div class="ci-row"><span class="k">广告</span><span class="v">本站暂不接受荐股类与合作荐股类广告。</span></div>
+      </div>
+      <div>
+        <form class="qa-form" style="position:static" id="contact-form" data-api="/api/messages" data-msg="contact-msg" data-okmsg="留言已送达编辑部，我们会尽快与你联系。">
+          <h3>在线留言</h3>
+          <p class="tip">标 * 为必填项。商务合作请在类型中选择"合作咨询“。</p>
+          <label for="c-name">称呼 *</label>
+          <input id="c-name" name="name" maxlength="24" required placeholder="你的姓名或公司名称">
+          <label for="c-contact">联系方式 *</label>
+          <input id="c-contact" name="contact" maxlength="60" required placeholder="邮箱或手机号">
+          <label for="c-type">留言类型</label>
+          <select id="c-type" name="type">
+            <option>合作咨询</option><option>内容投稿</option><option>读者反馈</option><option>内容纠错</option><option>其他</option>
+          </select>
+          <label for="c-text">留言内容 *</label>
+          <textarea id="c-text" name="text" maxlength="1000" required placeholder="请简要描述你的需求（10字以上）"></textarea>
+          <input name="website" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+          <button type="submit">发送留言</button>
+          <div id="contact-msg" hidden></div>
+        </form>
+      </div>
+    </div>
+  </div></main><footer><div class="wrap">
+<div class="foot-grid">
+  <div class="foot-brand">
+    <div class="brand-name">华股网</div>
+    <p>面向A股投资者的财经资讯门户：策略研判、行业纵深、解盘视频与读者问答。我们相信克制的内容与透明的数据，比喧嚣的预测更有价值。</p>
+  </div>
+  <div><h4>栏目</h4><ul><li><a href="/channel/strategy">策略研判</a></li><li><a href="/channel/company">公司观察</a></li><li><a href="/channel/industry">行业纵深</a></li><li><a href="/channel/macro">宏观政策</a></li><li><a href="/channel/fund">基金理财</a></li><li><a href="/channel/global">环球市场</a></li></ul></div>
+  <div><h4>服务</h4><ul><li><a href="/videos">视频解盘</a></li><li><a href="/qa">读者问答</a></li><li><a href="/search">站内搜索</a></li><li><a href="/feed.xml">RSS 订阅</a></li><li><a href="/contact">联系我们</a></li></ul></div>
+  <div><h4>声明</h4><ul>
+    <li>本站内容仅供信息交流，不构成投资建议</li>
+    <li>证券投资有风险，决策需独立判断</li>
+    <li>部分图表数据为模拟示意，请以官方披露为准</li>
+    <li>读者留言仅代表个人观点</li>
+  </ul></div>
+</div>
+<div class="foot-note">
+  <span>© 2026 华股网 HUASTOCK.COM · 沪ICP备（示例） · 联系：contact@huastock.com</span>
+  <span class="en">Rational Observation · Value Reference</span>
+</div>
+</div></footer>
+<button class="btn-top" id="btn-top" aria-label="返回顶部">↑</button>
+<script>window.__SITE__={base:""};</script>
+<script type="module" src="/assets/js/site.js"></script>
+</body></html>
