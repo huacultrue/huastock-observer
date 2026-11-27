@@ -1,0 +1,13 @@
+{
+  "name": "huastock-observer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "check": "node scripts/check.mjs",
+    "visual": "node scripts/visual-check.mjs",
+    "e2e": "node scripts/e2e.mjs"
+  }
+}
+

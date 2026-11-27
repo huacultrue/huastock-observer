@@ -1,0 +1,11 @@
+{
+  "name": "华股观澜",
+  "short_name": "华股观澜",
+  "description": "面向A股投资者的财经观察与视频解读网站",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f0e7",
+  "theme_color": "#152b45",
+  "icons": []
+}
+
