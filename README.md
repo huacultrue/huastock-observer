@@ -47,8 +47,8 @@ Vercel 常见提示为：
 
 | 主机 | 类型 | 目标 |
 | --- | --- | --- |
-| `@` | `A` | `76.76.21.21` |
-| `www` | `CNAME` | `cname.vercel-dns.com` |
+| `@` | `A` | 以 Vercel Domains 页面显示的当前 IP 为准 |
+| `www` | `CNAME` | 以 Vercel Domains 页面显示的当前 CNAME 为准 |
 
 请以 Vercel 部署后在 **Domains** 页面显示的值为准，DNS 服务商可能随平台调整记录。不要在 DNS 中保留冲突的旧 A 或 CNAME 记录。完成解析后，Vercel 会自动签发 HTTPS 证书。
 
