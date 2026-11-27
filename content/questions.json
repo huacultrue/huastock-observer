@@ -1,5 +1,13 @@
 [
   {
+    "id": "qmwzavni7ik",
+    "name": "上线自检",
+    "text": "生产写入自检，本条内容会立即删除。",
+    "contact": "internal-check",
+    "status": "pending",
+    "ts": 1795803234108
+  },
+  {
     "id": "sq1",
     "name": "阿汤",
     "status": "answered",
