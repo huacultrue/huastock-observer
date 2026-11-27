@@ -23,27 +23,27 @@
   "rewrites": [
     {
       "source": "/article/:path*",
-      "destination": "/index.html"
+      "destination": "/"
     },
     {
       "source": "/articles",
-      "destination": "/index.html"
+      "destination": "/"
     },
     {
       "source": "/videos",
-      "destination": "/index.html"
+      "destination": "/"
     },
     {
       "source": "/questions",
-      "destination": "/index.html"
+      "destination": "/"
     },
     {
       "source": "/contact",
-      "destination": "/index.html"
+      "destination": "/"
     },
     {
       "source": "/admin",
-      "destination": "/index.html"
+      "destination": "/"
     }
   ]
 }
