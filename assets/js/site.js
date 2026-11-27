@@ -8,8 +8,8 @@ const fmtPct = (v) => (v > 0 ? "+" : "") + v.toFixed(2) + "%";
 function marketOpen() {
   const now = new Date();
   const bj = new Date(now.getTime() + (now.getTimezoneOffset() + 480) * 60000);
-  const day = bj.getDay();
-  const mins = bj.getHours() * 60 + bj.getMinutes();
+  const day = bj.getUTCDay();
+  const mins = bj.getUTCHours() * 60 + bj.getUTCMinutes();
   if (day === 0 || day === 6) return false;
   return (mins >= 570 && mins <= 690) || (mins >= 780 && mins <= 900);
 }
@@ -122,8 +122,8 @@ async function loadComments(slug, box) {
 }
 
 function cmtHtml(c) {
-  const d = new Date(c.ts);
-  const time = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")} ${String(d.getHours()).padStart(2, "0")}:${String(d.getMinutes()).padStart(2, "0")}`;
+  const d = new Date(new Date(c.ts).getTime() + 8 * 3600 * 1000);
+  const time = `${d.getUTCFullYear()}-${String(d.getUTCMonth() + 1).padStart(2, "0")}-${String(d.getUTCDate()).padStart(2, "0")} ${String(d.getUTCHours()).padStart(2, "0")}:${String(d.getUTCMinutes()).padStart(2, "0")}`;
   const initial = (c.name || "读")[0];
   const reply = c.reply ? `<div class="ci-reply"><b>编辑部回复</b>${escHtml(c.reply.text)}</div>` : "";
   return `<div class="comment-item"><div class="ci-head"><span class="ci-ava">${escHtml(initial)}</span><span class="ci-name">${escHtml(c.name)}</span><span class="ci-time">${time}</span></div><p>${escHtml(c.text)}</p>${reply}</div>`;

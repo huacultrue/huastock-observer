@@ -4,14 +4,13 @@ const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&":
 const SITE = { name: "华股网", en: "HUASTOCK.COM", url: "https://www.huastock.com", desc: "A股财经资讯、解盘视频与投资者问答社区" };
 
 export const fmtDate = (iso) => {
-  const d = new Date(iso);
-  const p = (n) => String(n).padStart(2, "0");
-  return `${d.getFullYear()}年${d.getMonth() + 1}月${d.getDate()}日`;
+  const d = new Date(new Date(iso).getTime() + 8 * 3600 * 1000);
+  return `${d.getUTCFullYear()}年${d.getUTCMonth() + 1}月${d.getUTCDate()}日`;
 };
 export const fmtDateTime = (iso) => {
-  const d = new Date(iso);
+  const d = new Date(new Date(iso).getTime() + 8 * 3600 * 1000);
   const p = (n) => String(n).padStart(2, "0");
-  return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())} ${p(d.getHours())}:${p(d.getMinutes())}`;
+  return `${d.getUTCFullYear()}-${p(d.getUTCMonth() + 1)}-${p(d.getUTCDate())} ${p(d.getUTCHours())}:${p(d.getUTCMinutes())}`;
 };
 export const fmtViews = (v) => (v >= 10000 ? (v / 10000).toFixed(1) + "万" : String(v || 0));
 export const fmtDur = (s) => `${Math.floor((s || 0) / 60)}分${String(Math.floor((s || 0) % 60)).padStart(2, "0")}秒`;

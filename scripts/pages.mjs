@@ -183,8 +183,7 @@ export function articlePage(a, related, prev, next, comments) {
 }
 
 function commentItem(c) {
-  const d = new Date(c.ts);
-  const time = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")} ${String(d.getHours()).padStart(2, "0")}:${String(d.getMinutes()).padStart(2, "0")}`;
+  const time = fmtDateTime(new Date(c.ts).toISOString());
   const reply = c.reply ? `<div class="ci-reply"><b>编辑部回复</b>${esc(c.reply.text)}</div>` : "";
   return `<div class="comment-item"><div class="ci-head"><span class="ci-ava">${esc((c.name || "读")[0])}</span><span class="ci-name">${esc(c.name)}</span><span class="ci-time">${time}</span></div><p>${esc(c.text)}</p>${reply}</div>`;
 }
