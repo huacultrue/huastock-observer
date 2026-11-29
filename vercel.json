@@ -27,6 +27,6 @@
   ],
   "rewrites": [
     { "source": "/article/:slug", "destination": "/article/_view.html" },
-    { "source": "/video/:id", "destination": "/video/_watch.html" }
+    { "source": "/video/:id", "destination": "/video/_watch" }
   ]
 }
