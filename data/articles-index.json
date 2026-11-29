@@ -1,22 +1,344 @@
 {
  "articles": [
   {
-   "slug": "a50",
-   "title": "本周复盘：缩量整固期，结构行情的三条主线",
+   "slug": "a70",
+   "title": "12月的日历效应：跨年行情历史上赢面有多大",
+   "category": "data",
+   "author": "editorial",
+   "authorName": "华股网编辑部",
+   "publishedAt": "2026-11-29T19:30+08:00",
+   "excerpt": "把过去十几年的12月单月表现拉出来看，胜率并不低，但涨幅中位数远没有情绪渲染得那么夸张。跨年行情的钱，主要赚在结构上。",
+   "tags": [
+    "日历效应",
+    "跨年行情",
+    "数据图解"
+   ],
+   "readMinutes": 3,
+   "views": 59571,
+   "url": "/article/a70"
+  },
+  {
+   "slug": "a69",
+   "title": "下周策略：4000亿增量落地前，仓位该怎么摆",
    "category": "strategy",
    "author": "linwangshu",
    "authorName": "林望舒",
-   "publishedAt": "2026-11-27T20:30+08:00",
-   "excerpt": "本周指数以窄幅震荡收官，成交额较上周明显回落。复盘五个交易日的资金路径，围绕“自主可控、高股息、内需修复”的三条结构主线并未走坏，变的是参与节奏而非方向。",
+   "publishedAt": "2026-11-29T16:20+08:00",
+   "excerpt": "融资保证金比例11月30日正式下调，理论上打开约4000亿的杠杆空间。但历史经验是，政策利好的兑现节奏往往比公告慢半拍。",
    "tags": [
-    "周复盘",
-    "成交量",
-    "结构行情",
+    "下周策略",
+    "融资保证金",
     "仓位管理"
    ],
+   "readMinutes": 4,
+   "views": 18005,
+   "url": "/article/a69"
+  },
+  {
+   "slug": "a66",
+   "title": "AI存储：从周期商品到战略资源，定价逻辑正在换轨",
+   "category": "industry",
+   "author": "guqing",
+   "authorName": "顾青",
+   "publishedAt": "2026-11-29T10:40+08:00",
+   "excerpt": "全球半导体市场2026年首次突破1.5万亿美元，其中存储的贡献率远超上一轮周期。HBM挤占产能之后，普通DRAM的供给弹性被永久性削弱了。",
+   "tags": [
+    "AI存储",
+    "HBM",
+    "半导体周期"
+   ],
    "readMinutes": 3,
-   "views": 34529,
-   "url": "/article/a50"
+   "views": 25624,
+   "url": "/article/a66"
+  },
+  {
+   "slug": "a65",
+   "title": "银河证券2027年展望：震荡博弈格局下的结构性机会",
+   "category": "strategy",
+   "author": "linwangshu",
+   "authorName": "林望舒",
+   "publishedAt": "2026-11-29T09:20+08:00",
+   "excerpt": "银河证券11月29日发布2027年A股展望，核心判断是“震荡博弈”，并明确指出ETF资金的承接意愿。这份报告的几个提法值得逐条拆解。",
+   "tags": [
+    "机构观点",
+    "2027展望",
+    "银河证券"
+   ],
+   "readMinutes": 3,
+   "views": 48481,
+   "url": "/article/a65"
+  },
+  {
+   "slug": "a67",
+   "title": "纳指涨超2%、闪迪涨近16%：美股AI存储行情怎么传导到A股",
+   "category": "global",
+   "author": "gaoheming",
+   "authorName": "高鹤鸣",
+   "publishedAt": "2026-11-29T08:05+08:00",
+   "excerpt": "11月28日美股科技股集体走强，存储链条领涨。A股的映射逻辑这两年变过两次——从“跟涨”到“比价”，现在进入第三阶段。",
+   "tags": [
+    "美股",
+    "AI存储",
+    "跨市场传导"
+   ],
+   "readMinutes": 3,
+   "views": 33243,
+   "url": "/article/a67"
+  },
+  {
+   "slug": "a64",
+   "title": "周末复盘：大涨之后，技术面和资金面各留下了什么",
+   "category": "strategy",
+   "author": "linwangshu",
+   "authorName": "林望舒",
+   "publishedAt": "2026-11-28T20:00+08:00",
+   "excerpt": "一根3.73%的阳线之后，市场进入验证期。周线级别的缺口、融资盘的成本线、以及北向的净买入分布，三条线索指向不同的结论。",
+   "tags": [
+    "周末复盘",
+    "技术分析",
+    "资金面"
+   ],
+   "readMinutes": 3,
+   "views": 40862,
+   "url": "/article/a64"
+  },
+  {
+   "slug": "a68",
+   "title": "ETF爆量的另一面：被动资金是怎么放大波动的",
+   "category": "fund",
+   "author": "xuqinghe",
+   "authorName": "许清和",
+   "publishedAt": "2026-11-28T17:50+08:00",
+   "excerpt": "11月27日多只科创、创业板ETF成交额创历史新高，部分品种盘中溢价一度超过2%。被动工具在提供流动性的同时，也在改变波动的形态。",
+   "tags": [
+    "ETF",
+    "被动资金",
+    "溢价"
+   ],
+   "readMinutes": 3,
+   "views": 10386,
+   "url": "/article/a68"
+  },
+  {
+   "slug": "a63",
+   "title": "万得全A市净率1.55倍：处在近十年15.9%分位意味着什么",
+   "category": "data",
+   "author": "editorial",
+   "authorName": "华股网编辑部",
+   "publishedAt": "2026-11-28T16:30+08:00",
+   "excerpt": "财信证券在近期研报中给出了一组数据：万得全A市净率1.55倍，位于近十年15.9%分位。这个位置历史上出现过几次，后面都发生了什么。",
+   "tags": [
+    "估值分位",
+    "市净率",
+    "数据图解"
+   ],
+   "readMinutes": 3,
+   "views": 63719,
+   "url": "/article/a63"
+  },
+  {
+   "slug": "a62",
+   "title": "北证50单日涨10%：专精特新的定价锚正在被重设",
+   "category": "strategy",
+   "author": "linwangshu",
+   "authorName": "林望舒",
+   "publishedAt": "2026-11-28T15:10+08:00",
+   "excerpt": "北证50在11月27日涨到接近日内涨幅上限。这个市场长期被当作流动性洼地，但今年三季度以来，成交结构发生了实质变化。",
+   "tags": [
+    "北交所",
+    "北证50",
+    "专精特新"
+   ],
+   "readMinutes": 3,
+   "views": 56100,
+   "url": "/article/a62"
+  },
+  {
+   "slug": "a61",
+   "title": "券商板块的估值切换：从看天吃饭到财富管理",
+   "category": "industry",
+   "author": "linwangshu",
+   "authorName": "林望舒",
+   "publishedAt": "2026-11-28T13:40+08:00",
+   "excerpt": "券商在11月27日大涨，逻辑并不是简单的“牛市旗手”。两融、经纪、资管三块业务的收入结构变化，正在改变这个行业的估值方法。",
+   "tags": [
+    "券商",
+    "非银金融",
+    "估值切换"
+   ],
+   "readMinutes": 3,
+   "views": 78957,
+   "url": "/article/a61"
+  },
+  {
+   "slug": "a59",
+   "title": "科创50单日涨15.07%：硬科技的估值锚被重新钉了一次",
+   "category": "strategy",
+   "author": "linwangshu",
+   "authorName": "林望舒",
+   "publishedAt": "2026-11-28T11:00+08:00",
+   "excerpt": "15%的单日涨幅在A股宽基指数历史上极其罕见。这一天之后，科创50的估值分位从偏低区间直接跳到了中位——机会和风险同时被重定价。",
+   "tags": [
+    "科创板",
+    "科创50",
+    "估值重估"
+   ],
+   "readMinutes": 4,
+   "views": 43958,
+   "url": "/article/a59"
+  },
+  {
+   "slug": "a58",
+   "title": "CPO的产业化临界点：能效提升5倍，1.6T明年放量",
+   "category": "industry",
+   "author": "guqing",
+   "authorName": "顾青",
+   "publishedAt": "2026-11-28T10:20+08:00",
+   "excerpt": "传统可插拔光模块在万卡级集群里遇到了物理瓶颈。共封装光学（CPO）把光引擎搬到芯片旁边，能效提升约5倍——但量产难度也高一个量级。",
+   "tags": [
+    "CPO",
+    "光模块",
+    "算力基础设施"
+   ],
+   "readMinutes": 4,
+   "views": 51577,
+   "url": "/article/a58"
+  },
+  {
+   "slug": "a55",
+   "title": "创业板做市商制度落地：一次容易被低估的流动性基建",
+   "category": "macro",
+   "author": "editorial",
+   "authorName": "华股网编辑部",
+   "publishedAt": "2026-11-28T09:30+08:00",
+   "excerpt": "做市商制度从科创板扩到创业板，配合交易所降费，构成了11月27日政策组合拳里最“技术”的一环。它解决的是报价连续性问题。",
+   "tags": [
+    "创业板",
+    "做市商",
+    "交易制度"
+   ],
+   "readMinutes": 3,
+   "views": 57386,
+   "url": "/article/a55"
+  },
+  {
+   "slug": "a56",
+   "title": "央行《中国金融稳定报告（2026）》：六个要点与一个信号",
+   "category": "macro",
+   "author": "zhouzhenghong",
+   "authorName": "周正弘",
+   "publishedAt": "2026-11-28T08:15+08:00",
+   "excerpt": "报告与11月27日的大涨同日发布，很容易被市场情绪盖过。但里面对中小金融机构、地方债务和房地产的表述，比盘面重要得多。",
+   "tags": [
+    "央行",
+    "金融稳定报告",
+    "宏观政策"
+   ],
+   "readMinutes": 4,
+   "views": 49767,
+   "url": "/article/a56"
+  },
+  {
+   "slug": "a60",
+   "title": "龙虎榜里的机构足迹：35只个股现身，24只被净买入",
+   "category": "data",
+   "author": "editorial",
+   "authorName": "华股网编辑部",
+   "publishedAt": "2026-11-27T22:00+08:00",
+   "excerpt": "11月27日龙虎榜数据显示，机构专用席位出现在35只个股中，净买入24只、净卖出11只。这份名单比涨幅榜更能说明专业资金的态度。",
+   "tags": [
+    "龙虎榜",
+    "机构动向",
+    "数据图解"
+   ],
+   "readMinutes": 3,
+   "views": 71338,
+   "url": "/article/a60"
+  },
+  {
+   "slug": "a54",
+   "title": "融资保证金降至80%：约4000亿增量资金的测算与边界",
+   "category": "macro",
+   "author": "zhouzhenghong",
+   "authorName": "周正弘",
+   "publishedAt": "2026-11-27T21:05+08:00",
+   "excerpt": "融资保证金比例从100%下调至80%，11月30日起生效。市场流传的“4000亿增量”是怎么算出来的，这个数字又有多少能真正入市。",
+   "tags": [
+    "融资保证金",
+    "两融",
+    "杠杆资金"
+   ],
+   "readMinutes": 4,
+   "views": 65005,
+   "url": "/article/a54"
+  },
+  {
+   "slug": "a53",
+   "title": "国常会“稳市”表述全解读：从信号到落地的时间差",
+   "category": "macro",
+   "author": "zhouzhenghong",
+   "authorName": "周正弘",
+   "publishedAt": "2026-11-27T20:10+08:00",
+   "excerpt": "11月27日午后市场直线拉升，触发点是国常会关于资本市场的表述。这类会议通稿的用词变化，往往是政策转向最早的痕迹。",
+   "tags": [
+    "国常会",
+    "稳市",
+    "政策解读"
+   ],
+   "readMinutes": 4,
+   "views": 11672,
+   "url": "/article/a53"
+  },
+  {
+   "slug": "a57",
+   "title": "半导体为什么是这轮的龙头：存储、设备、EDA三线共振",
+   "category": "industry",
+   "author": "guqing",
+   "authorName": "顾青",
+   "publishedAt": "2026-11-27T19:45+08:00",
+   "excerpt": "全球半导体市场2026年首次突破1.5万亿美元。但A股半导体这轮上涨，靠的不是周期复苏一个理由——三条逻辑同时成立才是关键。",
+   "tags": [
+    "半导体",
+    "国产替代",
+    "产业周期"
+   ],
+   "readMinutes": 4,
+   "views": 42148,
+   "url": "/article/a57"
+  },
+  {
+   "slug": "a52",
+   "title": "2.02万亿成交的解剖：6913亿增量资金从哪里来",
+   "category": "data",
+   "author": "editorial",
+   "authorName": "华股网编辑部",
+   "publishedAt": "2026-11-27T18:20+08:00",
+   "excerpt": "11月27日两市成交20172.63亿元，较前一交易日增加约6913亿，为历史上第五高的单日成交额。这笔钱的构成，比总额更值得研究。",
+   "tags": [
+    "成交额",
+    "资金流向",
+    "数据图解"
+   ],
+   "readMinutes": 3,
+   "views": 19291,
+   "url": "/article/a52"
+  },
+  {
+   "slug": "a51",
+   "title": "收评：沪指涨3.73%重返3600点，创业板指大涨11.61%",
+   "category": "strategy",
+   "author": "linwangshu",
+   "authorName": "林望舒",
+   "publishedAt": "2026-11-27T15:40+08:00",
+   "excerpt": "午后政策信号引爆全场，两市成交突破2万亿，超5300只个股上涨、400余只涨停。这不是一次普通的反弹，量能与广度的组合说明了别的东西。",
+   "tags": [
+    "收评",
+    "11月27日",
+    "放量大涨"
+   ],
+   "readMinutes": 4,
+   "views": 26910,
+   "url": "/article/a51"
   },
   {
    "slug": "a49",
@@ -136,6 +458,24 @@
    "readMinutes": 3,
    "views": 20577,
    "url": "/article/a43"
+  },
+  {
+   "slug": "a50",
+   "title": "本周复盘：缩量整固期，结构行情的三条主线",
+   "category": "strategy",
+   "author": "linwangshu",
+   "authorName": "林望舒",
+   "publishedAt": "2026-11-21T20:30+08:00",
+   "excerpt": "本周指数以窄幅震荡收官，成交额较上周明显回落。复盘五个交易日的资金路径，围绕“自主可控、高股息、内需修复”的三条结构主线并未走坏，变的是参与节奏而非方向。",
+   "tags": [
+    "周复盘",
+    "成交量",
+    "结构行情",
+    "仓位管理"
+   ],
+   "readMinutes": 3,
+   "views": 34529,
+   "url": "/article/a50"
   },
   {
    "slug": "a42",
@@ -852,5 +1192,5 @@
    "url": "/article/a01"
   }
  ],
- "at": 1795803368765
+ "at": 1795969254082
 }

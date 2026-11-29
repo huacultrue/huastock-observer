@@ -1,17 +1,30 @@
 import { CATEGORIES, CATEGORY_MAP } from "../data/categories.mjs";
+import { existsSync } from "node:fs";
+import { join } from "node:path";
 import { renderBlocks } from "../assets/js/blocks.mjs";
-import { SEED_VIDEOS } from "../data/videos.mjs";
+import { sortedVideos } from "../data/videos.mjs";
 import { fmtDate, fmtDateTime, fmtViews, catBadge, chCatTag, newsList, chItem, secHead, shell } from "./layout.mjs";
+import { articleLd, breadcrumbLd, orgLd, renderLd, videoLd, websiteLd } from "./jsonld.mjs";
 
 const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const videoMap = () => Object.fromEntries(SEED_VIDEOS.map((v) => [v.id, v]));
+const videoMap = () => Object.fromEntries(sortedVideos().map((v) => [v.id, v]));
+const IMG_DIR = join(import.meta.dirname, "..", "assets", "img");
+/* 首页次条配图：优先使用该文章的专属图，缺失时回退到通用配图，避免上线后出现 404 */
+function subStoryImage(slug) {
+  const own = `/assets/img/hero-${slug}.png`;
+  if (existsSync(join(IMG_DIR, `hero-${slug}.png`))) return own;
+  const pool = ["/assets/img/hero-a49.png", "/assets/img/hero-a48.png", "/assets/img/hero-ext.png"];
+  let h = 0;
+  for (let i = 0; i < slug.length; i++) h = (h * 31 + slug.charCodeAt(i)) >>> 0;
+  return pool[h % pool.length];
+}
 
 export function homePage(articles, hot) {
   const lead = articles.find((a) => a.featured) || articles[0];
   const subs = articles.slice(1, 3);
   const latest = articles.slice(3, 12);
   const byCat = (key, n = 5) => articles.filter((a) => a.category === key).slice(0, n);
-  const latestVideo = SEED_VIDEOS[0];
+  const latestVideo = sortedVideos()[0];
   const content = `<div class="wrap">
   <div class="hero-grid reveal">
     <article class="lead-story">
@@ -29,7 +42,7 @@ export function homePage(articles, hot) {
       </div>
     </article>
     <div class="sub-stories">
-      ${subs.map((a) => `<article class="sub-story"><a class="th" href="${a.url}"><img src="/assets/img/hero-${a.slug}.png" alt="${esc(a.title)}" loading="lazy"></a><div><h3><a href="${a.url}">${esc(a.title)}</a></h3><p>${esc(a.excerpt)}</p></div></article>`).join("")}
+      ${subs.map((a) => `<article class="sub-story"><a class="th" href="${a.url}"><img src="${subStoryImage(a.slug)}" alt="${esc(a.title)}" loading="lazy"></a><div><h3><a href="${a.url}">${esc(a.title)}</a></h3><p>${esc(a.excerpt)}</p></div></article>`).join("")}
       <div class="newslist" style="border-top:2px solid var(--ink)">
         <ul class="newslist">
         ${articles.slice(3, 7).map((a) => `<li><a href="${a.url}"><span class="time">${esc(fmtDateTime(a.publishedAt).slice(11))}</span><span class="ti">${esc(a.title)}</span></a></li>`).join("")}
@@ -76,7 +89,7 @@ export function homePage(articles, hot) {
   <section class="video-sec"><div class="wrap">
     ${secHead("解盘视频", "VIDEO BRIEFING", "/videos")}
     <div class="video-grid">
-      ${SEED_VIDEOS.map(videoCard).join("")}
+      ${sortedVideos().map(videoCard).join("")}
     </div>
   </div></section>
 
@@ -95,7 +108,7 @@ export function homePage(articles, hot) {
     </div>
   </div></section>
 </div>`;
-  return shell({ title: null, path: "/", nav: "home", content, desc: SITE_DESC() });
+  return shell({ title: null, path: "/", nav: "home", content, desc: SITE_DESC(), jsonLd: renderLd(websiteLd(), orgLd()) });
 }
 
 function SITE_DESC() { return "华股网：A股财经资讯门户，提供策略研判、行业观察、解盘视频与投资者问答。"; }
@@ -114,13 +127,21 @@ export function channelPage(cat, articles, page, totalPages) {
   const c = CATEGORY_MAP[cat];
   const per = 10;
   const list = articles.slice((page - 1) * per, page * per);
-  const pager = totalPages > 1 ? `<div class="pager">${Array.from({ length: totalPages }, (_, i) => i + 1).map((p) => (p === page ? `<span class="cur">${p}</span>` : `<a href="/channel/${cat}?p=${p}">${p}</a>`)).join("")}</div>` : "";
+  const pager = totalPages > 1 ? `<div class="pager">${Array.from({ length: totalPages }, (_, i) => i + 1).map((p) => (p === page ? `<span class="cur">${p}</span>` : `<a href="${p === 1 ? `/channel/${cat}` : `/channel/${cat}-${p}`}">${p}</a>`)).join("")}</div>` : "";
   const content = `<div class="wrap">
     <div class="page-head"><h1>${c.name}</h1><span class="desc">${c.desc}</span></div>
     <div class="channel-list" style="margin-top:18px">${list.map((a) => chItem(a, true)).join("")}</div>
     ${pager}
   </div>`;
-  return shell({ title: c.name, path: `/channel/${cat}`, nav: cat, content, desc: c.desc });
+  return shell({
+    title: page > 1 ? `${c.name}（第 ${page} 页）` : c.name, path: page > 1 ? `/channel/${cat}-${page}` : `/channel/${cat}`, nav: cat, content, desc: c.desc,
+    jsonLd: renderLd(breadcrumbLd([{ name: "首页", url: "/" }, { name: c.name, url: `/channel/${cat}` }]), {
+      "@context": "https://schema.org", "@type": "CollectionPage",
+      name: `${c.name} - 华股网`, description: c.desc,
+      url: `https://www.huastock.com/channel/${cat}`, inLanguage: "zh-CN",
+      isPartOf: { "@type": "WebSite", name: "华股网", url: "https://www.huastock.com" }
+    })
+  });
 }
 
 export function articlePage(a, related, prev, next, comments) {
@@ -178,7 +199,12 @@ export function articlePage(a, related, prev, next, comments) {
     path: a.url,
     nav: a.category,
     content,
-    ogType: "article"
+    ogType: "article",
+    jsonLd: renderLd(
+      articleLd(a, c),
+      breadcrumbLd([{ name: "首页", url: "/" }, { name: c.name, url: `/channel/${c.key}` }, { name: a.title, url: a.url }]),
+      a.video ? videoLd(videoMap()[a.video] || { id: a.video, title: a.title }) : null
+    )
   });
 }
 

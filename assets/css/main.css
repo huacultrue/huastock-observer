@@ -27,6 +27,7 @@ img,svg,iframe{max-width:100%;display:block}
 .tq{display:flex;gap:5px;white-space:nowrap;cursor:default}
 .tq .n{color:#9aa6bc}.tq .p{color:#eef1f6;font-weight:600}.tq .c{font-weight:600}
 .tq .c.up{color:#ff8a80}.tq .c.down{color:#69d29a}
+.tq-muted{color:#7d8ca9;font-size:12px}
 @media(max-width:900px){.top-quotes{display:none}}
 
 /* ===== 报头 ===== */

@@ -23,12 +23,6 @@ function initMarket() {
   }
   const box = $("#top-quotes");
   if (!box) return;
-  const fallback = [
-    { name: "上证指数", price: 3289.42, pct: 0.32 },
-    { name: "深证成指", price: 10412.85, pct: 0.41 },
-    { name: "创业板指", price: 2150.62, pct: -0.18 },
-    { name: "沪深300", price: 3812.44, pct: 0.26 }
-  ];
   function render(quotes, stale) {
     box.innerHTML = quotes
       .slice(0, 4)
@@ -54,7 +48,7 @@ function initMarket() {
       const data = await res.json();
       render(data.quotes, data.stale);
     } catch {
-      render(fallback, true);
+      box.innerHTML = '<span class="tq-muted">行情数据暂时不可用</span>';
     }
   }
   tick();

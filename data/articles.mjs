@@ -3,9 +3,10 @@ import { ARTICLES_2 } from "./articles-2.mjs";
 import { ARTICLES_3 } from "./articles-3.mjs";
 import { ARTICLES_4 } from "./articles-4.mjs";
 import { ARTICLES_5 } from "./articles-5.mjs";
+import { ARTICLES_6 } from "./articles-6.mjs";
 import { getAuthor } from "./authors.mjs";
 
-export const ARTICLES = [...ARTICLES_1, ...ARTICLES_2, ...ARTICLES_3, ...ARTICLES_4, ...ARTICLES_5];
+export const ARTICLES = [...ARTICLES_1, ...ARTICLES_2, ...ARTICLES_3, ...ARTICLES_4, ...ARTICLES_5, ...ARTICLES_6];
 
 function hash(s) {
   let h = 2166136261;

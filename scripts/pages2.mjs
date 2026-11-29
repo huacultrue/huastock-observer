@@ -1,7 +1,8 @@
 import { CATEGORIES } from "../data/categories.mjs";
-import { SEED_VIDEOS } from "../data/videos.mjs";
+import { sortedVideos } from "../data/videos.mjs";
 import { fmtDateTime, secHead, shell } from "./layout.mjs";
 import { videoCard } from "./pages.mjs";
+import { faqLd, renderLd, videoListLd } from "./jsonld.mjs";
 
 const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
@@ -10,7 +11,7 @@ export function videosPage() {
     <div class="page-head"><h1>视频解盘</h1><span class="desc">每日收盘点评、周度策略与 AI 关键词成片</span></div>
     <section class="section">
       ${secHead("最新上线", "LATEST", "")}
-      <div class="video-grid" style="grid-template-columns:repeat(3,1fr)">${SEED_VIDEOS.map(videoCard).join("")}</div>
+      <div class="video-grid" style="grid-template-columns:repeat(3,1fr)">${sortedVideos().map(videoCard).join("")}</div>
     </section>
     <section class="section">
       ${secHead("栏目说明", "ABOUT", "")}
@@ -19,7 +20,11 @@ export function videosPage() {
       </div></div>
     </section>
   </div>`;
-  return shell({ title: "视频解盘", path: "/videos", nav: "videos", content, desc: "华股网视频解盘栏目：收盘点评、策略快评与AI关键词成片。" });
+  return shell({
+    title: "视频解盘", path: "/videos", nav: "videos", content,
+    desc: "华股网视频解盘栏目：收盘点评、策略快评与AI关键词成片。",
+    jsonLd: renderLd(videoListLd(sortedVideos()))
+  });
 }
 
 export function qaPage(questions) {
@@ -59,7 +64,10 @@ export function qaPage(questions) {
       </aside>
     </div>
   </div>`;
-  return shell({ title: "读者问答", path: "/qa", nav: "qa", content, desc: "华股网读者问答：向编辑部提问，公开作答。" });
+  return shell({
+    title: "读者问答", path: "/qa", nav: "qa", content, desc: "华股网读者问答：向编辑部提问，公开作答。",
+    jsonLd: renderLd(faqLd(questions))
+  });
 }
 
 export function contactPage() {
@@ -72,7 +80,6 @@ export function contactPage() {
         <div class="ci-row"><span class="k">内容投稿</span><span class="v">tougao@huastock.com</span></div>
         <div class="ci-row"><span class="k">读者反馈</span><span class="v">feedback@huastock.com</span></div>
         <div class="ci-row"><span class="k">工作时间</span><span class="v">周一至周五 9:00 - 18:00（法定节假日除外）</span></div>
-        <div class="ci-row"><span class="k">办公地址</span><span class="v">上海市浦东新区（示例地址，详见关于页）</span></div>
         <h2 style="margin-top:24px">常见问题</h2>
         <div class="ci-row"><span class="k">投稿</span><span class="v">3000字以内的深度分析优先，请附上联系方式与过往作品。</span></div>
         <div class="ci-row"><span class="k">内容纠错</span><span class="v">正文页底部留言注明即可，编辑部每日核对。</span></div>
@@ -81,7 +88,7 @@ export function contactPage() {
       <div>
         <form class="qa-form" style="position:static" id="contact-form" data-api="/api/messages" data-msg="contact-msg" data-okmsg="留言已送达编辑部，我们会尽快与你联系。">
           <h3>在线留言</h3>
-          <p class="tip">标 * 为必填项。商务合作请在类型中选择"合作咨询“。</p>
+          <p class="tip">标 * 为必填项。商务合作请在类型中选择“合作咨询”。</p>
           <label for="c-name">称呼 *</label>
           <input id="c-name" name="name" maxlength="24" required placeholder="你的姓名或公司名称">
           <label for="c-contact">联系方式 *</label>

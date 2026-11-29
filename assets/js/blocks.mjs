@@ -38,7 +38,7 @@ export function renderBlock(b, ctx = {}) {
     case "list":
       return `<${b.ordered ? "ol" : "ul"}>${(b.items || []).map((i) => `<li>${inline(typeof i === "string" ? i : i.text)}</li>`).join("")}</${b.ordered ? "ol" : "ul"}>`;
     case "chart": {
-      const svg = renderChartSVG({ type: b.chart?.type, seed: b.chart?.seed, title: b.chart?.title, source: b.chart?.source || "数据为模拟示意", labels: b.chart?.labels, items: b.chart?.items, seriesCount: b.chart?.seriesCount, seriesNames: b.chart?.seriesNames, n: b.chart?.n, bars: b.chart?.bars, note: b.chart?.note, unit: b.chart?.unit });
+      const svg = renderChartSVG({ source: "数据为模拟示意", ...(b.chart || {}) });
       return `<figure class="chart">${svg}<figcaption><span>${esc(b.chart?.title || "")}</span><span>${esc(b.chart?.source || "数据为模拟示意")}</span></figcaption></figure>`;
     }
     case "table":

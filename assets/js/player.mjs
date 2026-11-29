@@ -128,8 +128,9 @@ export function mountPlayer(container, video, opts = {}) {
     } else if (scene.type === "ticker") {
       drawBg();
       const q = scene.quote || { name: "上证指数示意", start: 3200 };
-      const price = q.start * (1 + 0.012 * EASE(Math.min(1, p * 1.6)));
-      const pct = (2.12 * EASE(Math.min(1, p * 1.6))).toFixed(2);
+      const target = Number.isFinite(q.pct) ? q.pct : 2.12;
+      const price = q.start * (1 + (target / 100) * EASE(Math.min(1, p * 1.6)));
+      const pct = (target * EASE(Math.min(1, p * 1.6))).toFixed(2);
       fadeText(scene.head || "实时快照", 100, 170, `700 40px ${serif}`, "#eef1f6", p, 800);
       ctx.font = `700 110px ${serif}`; ctx.fillStyle = "#ff8a80";
       ctx.shadowColor = "rgba(0,0,0,.4)"; ctx.shadowBlur = 14;
@@ -137,9 +138,9 @@ export function mountPlayer(container, video, opts = {}) {
       ctx.shadowBlur = 0;
       ctx.font = `600 40px ${FONTS.sans}`;
       ctx.fillStyle = "#ff8a80";
-      ctx.fillText(`+${pct}%`, 100 + ctx.measureText(price.toFixed(2)).width + 240, 360);
+      ctx.fillText(`${target >= 0 ? "+" : ""}${pct}%`, 100 + ctx.measureText(price.toFixed(2)).width + 240, 360);
       ctx.fillStyle = "#8a97b0"; ctx.font = `400 26px ${FONTS.sans}`;
-      ctx.fillText(q.name + "（模拟数据）", 100, 430);
+      ctx.fillText(q.name + (q.real ? "（数据：交易所行情）" : "（模拟数据）"), 100, 430);
       const bw = 300 * EASE(Math.min(1, p));
       ctx.fillStyle = "rgba(179,39,30,.75)";
       ctx.fillRect(100, 500, bw, 10);

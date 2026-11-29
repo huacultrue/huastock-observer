@@ -106,15 +106,21 @@ function seriesData(spec) {
 }
 function chartLine(spec, W = 720, H = 340) {
   const o = frame(W, H);
-  const count = spec.series || (spec.labels ? spec.labels.length : 12);
-  const series = Array.from({ length: Math.min(4, spec.seriesCount || 2) }, (_, k) => {
-    const rng = mulberry32(hash(String(spec.seed ?? 5) + k + (spec.title || "")));
-    const drift = k === 0 ? 2 : -1;
-    const data = Array.from({ length: count }, (_, i) => 50 + rng() * 30 + i * drift * (1 + rng()));
-    return { name: spec.seriesNames?.[k] || ["本期", "上期", "参考"][k] || `序列${k + 1}`, data, color: PALETTE[k % PALETTE.length] };
-  });
+  const real = spec.data ? (Array.isArray(spec.data[0]) ? spec.data : [spec.data]) : null;
+  const count = real ? real[0].length : (spec.series || (spec.labels ? spec.labels.length : 12));
+  const series = real
+    ? real.map((d, k) => ({ name: spec.seriesNames?.[k] || ["本期", "对比"][k] || `序列${k + 1}`, data: d.map(Number), color: (spec.colors && spec.colors[k]) || PALETTE[k % PALETTE.length] }))
+    : Array.from({ length: Math.min(4, spec.seriesCount || 2) }, (_, k) => {
+        const rng = mulberry32(hash(String(spec.seed ?? 5) + k + (spec.title || "")));
+        const drift = k === 0 ? 2 : -1;
+        const data = Array.from({ length: count }, (_, i) => 50 + rng() * 30 + i * drift * (1 + rng()));
+        return { name: spec.seriesNames?.[k] || ["本期", "上期", "参考"][k] || `序列${k + 1}`, data, color: PALETTE[k % PALETTE.length] };
+      });
   const all = series.flatMap((s) => s.data);
-  const min = Math.min(...all) * 0.9, max = Math.max(...all) * 1.05;
+  const lo = Math.min(...all), hi = Math.max(...all);
+  const pad = Math.max(Math.abs(hi) * 0.04, (hi - lo) * 0.12 || 1);
+  const min = real ? lo - pad : lo * 0.9;
+  const max = real ? hi + pad : hi * 1.05;
   const x = (i) => o.l + (o.w * i) / (count - 1);
   const y = (v) => o.t + o.h * (1 - (v - min) / (max - min));
   let s = head(spec.title || "对比示意") + axis(o, o.l, o.l + o.w, o.t, o.t + o.h) + grid(o, o.l, o.l + o.w, { min, max });
@@ -128,7 +134,7 @@ function chartLine(spec, W = 720, H = 340) {
     s += `<circle cx="${x(count - 1)}" cy="${y(se.data[count - 1])}" r="3.2" fill="${se.color}"/>`;
   });
   (spec.labels || []).forEach((lb, i) => {
-    if (!lb || i % Math.ceil(count / 8) !== 0) return;
+    if (!lb || i % Math.max(1, Math.ceil(count / 8)) !== 0) return;
     s += `<text x="${x(i)}" y="${o.t + o.h + 16}" text-anchor="middle" class="ax">${esc(lb)}</text>`;
   });
   const lx = o.l + 4;
@@ -143,11 +149,15 @@ function chartLine(spec, W = 720, H = 340) {
 function chartBar(spec, W = 720, H = 340) {
   const o = frame(W, H);
   const labels = spec.labels || ["一季", "二季", "三季度", "四季度"];
-  const groups = Array.from({ length: Math.min(3, spec.groups || 2) }, (_, k) => {
-    const rng = mulberry32(hash(String(spec.seed ?? 11) + k + (spec.title || "")));
-    return { name: spec.seriesNames?.[k] || ["今年", "去年"][k] || `组${k + 1}`, data: labels.map(() => 30 + rng() * 70), color: PALETTE[k % PALETTE.length] };
-  });
-  const max = Math.max(...groups.flatMap((g) => g.data)) * 1.1;
+  const real = spec.data ? (Array.isArray(spec.data[0]) ? spec.data : [spec.data]) : null;
+  const groups = real
+    ? real.map((d, k) => ({ name: spec.seriesNames?.[k] || `系列${k + 1}`, data: d.map(Number), color: (spec.colors && spec.colors[k]) || PALETTE[k % PALETTE.length] }))
+    : Array.from({ length: Math.min(3, spec.groups || 2) }, (_, k) => {
+        const rng = mulberry32(hash(String(spec.seed ?? 11) + k + (spec.title || "")));
+        return { name: spec.seriesNames?.[k] || ["今年", "去年"][k] || `组${k + 1}`, data: labels.map(() => 30 + rng() * 70), color: PALETTE[k % PALETTE.length] };
+      });
+  const allv = groups.flatMap((g) => g.data);
+  const max = Math.max(...allv) * 1.1;
   const n = labels.length;
   const slot = o.w / n;
   const bw = Math.min(26, (slot * 0.6) / groups.length);
@@ -157,7 +167,7 @@ function chartBar(spec, W = 720, H = 340) {
       const h = (v / max) * o.h;
       const x = o.l + slot * i + slot * 0.2 + k * bw;
       s += `<rect x="${x}" y="${o.t + o.h - h}" width="${bw - 3}" height="${h}" fill="${g.color}" ${k === 1 ? 'opacity="0.55"' : ""}/>`;
-      s += `<text x="${x + (bw - 3) / 2}" y="${o.t + o.h - h - 5}" text-anchor="middle" class="ax">${Math.round(v)}</text>`;
+      s += `<text x="${x + (bw - 3) / 2}" y="${o.t + o.h - h - 5}" text-anchor="middle" class="ax">${spec.decimals != null ? v.toFixed(spec.decimals) : (Math.abs(v) >= 100 ? Math.round(v) : Math.round(v * 10) / 10)}</text>`;
     });
   });
   labels.forEach((lb, i) => {

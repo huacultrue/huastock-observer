@@ -74,7 +74,10 @@ W("data/articles-index.json", JSON.stringify({ articles: index, at: Date.now() }
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://www.huastock.com/</loc><lastmod>2026-11-28</lastmod><priority>1.0</priority></url>
-${CATEGORIES.map((c) => `<url><loc>https://www.huastock.com/channel/${c.key}</loc><priority>0.8</priority></url>`).join("\n")}
+${CATEGORIES.flatMap((c) => {
+  const n = Math.max(1, Math.ceil(articles.filter((a) => a.category === c.key).length / 10));
+  return Array.from({ length: n }, (_, i) => `<url><loc>https://www.huastock.com/channel/${c.key}${i ? `-${i + 1}` : ""}</loc><priority>0.8</priority></url>`);
+}).join("\n")}
 ${articles.map((a) => `<url><loc>https://www.huastock.com/article/${a.slug}</loc><lastmod>${a.publishedAt.slice(0, 10)}</lastmod><priority>${a.featured ? "0.9" : "0.7"}</priority></url>`).join("\n")}
 <url><loc>https://www.huastock.com/videos</loc><priority>0.8</priority></url>
 <url><loc>https://www.huastock.com/qa</loc><priority>0.6</priority></url>

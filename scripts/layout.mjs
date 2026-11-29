@@ -48,6 +48,7 @@ export function head(opts = {}) {
 <link rel="apple-touch-icon" href="/assets/img/icon-192.png">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="stylesheet" href="/assets/css/main.css">
+${opts.jsonLd || ""}
 </head>
 <body>
 <noscript><div class="noscript-msg">华股网建议开启 JavaScript 以获得完整体验（行情、评论与视频功能）。</div></noscript>`;
@@ -107,7 +108,7 @@ export function footer() {
   </ul></div>
 </div>
 <div class="foot-note">
-  <span>© 2026 华股网 HUASTOCK.COM · 沪ICP备（示例） · 联系：contact@huastock.com</span>
+  <span>© 2026 华股网 HUASTOCK.COM · 联系：contact@huastock.com</span>
   <span class="en">Rational Observation · Value Reference</span>
 </div>
 </div></footer>
