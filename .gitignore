@@ -4,3 +4,5 @@ node_modules/
 *.log
 .tmp/
 data/.cache/
+.vercel
+.env*
