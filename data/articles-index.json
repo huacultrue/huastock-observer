@@ -1,6 +1,1706 @@
 {
  "articles": [
   {
+   "slug": "a170",
+   "title": "股权激励的三重信号：考核目标里藏着业绩指引",
+   "category": "company",
+   "author": "shenqinan",
+   "authorName": "沈其南",
+   "publishedAt": "2026-12-19T18:30+08:00",
+   "excerpt": "股权激励草案的考核条件，是管理层用身家签下的业绩指引。解锁条件的松紧与覆盖范围，比激励金额本身更有信息量。",
+   "tags": [
+    "股权激励",
+    "考核目标",
+    "公司观察"
+   ],
+   "readMinutes": 3,
+   "views": 17568,
+   "url": "/article/a170"
+  },
+  {
+   "slug": "a169",
+   "title": "地产数据的止跌信号：三个需要同时出现的指标",
+   "category": "macro",
+   "author": "zhouzhenghong",
+   "authorName": "周正弘",
+   "publishedAt": "2026-12-19T17:40+08:00",
+   "excerpt": "地产链的定价从政策博弈转向数据验证。销售、库存与开工三个指标同时企稳，才是板块行情从反弹升级为反转的条件。",
+   "tags": [
+    "房地产",
+    "数据验证",
+    "地产链"
+   ],
+   "readMinutes": 3,
+   "views": 15646,
+   "url": "/article/a169"
+  },
+  {
+   "slug": "a150",
+   "title": "本周策略：年报预告季的攻守转换表",
+   "category": "strategy",
+   "author": "linwangshu",
+   "authorName": "林望舒",
+   "publishedAt": "2026-12-19T17:20+08:00",
+   "excerpt": "预告季的操作不是简单的避雷，是一张攻守转换表。哪些仓位该在预告前减、哪些该留到预告后加，规则可以写清楚。",
+   "tags": [
+    "预告季",
+    "策略",
+    "仓位管理"
+   ],
+   "readMinutes": 3,
+   "views": 77122,
+   "url": "/article/a150"
+  },
+  {
+   "slug": "a130",
+   "title": "军工订单周期复盘：从“十五五”备装到交付节奏",
+   "category": "industry",
+   "author": "guqing",
+   "authorName": "顾青",
+   "publishedAt": "2026-12-19T16:30+08:00",
+   "excerpt": "订单周期的拐点信号在合同负债与预收款里最早出现。复盘上一轮军工行情的节奏，对理解当下的持仓结构有直接参考价值。",
+   "tags": [
+    "军工",
+    "订单周期",
+    "行业复盘"
+   ],
+   "readMinutes": 3,
+   "views": 72740,
+   "url": "/article/a130"
+  },
+  {
+   "slug": "a168",
+   "title": "年末防守与春季布局的切换清单",
+   "category": "strategy",
+   "author": "linwangshu",
+   "authorName": "林望舒",
+   "publishedAt": "2026-12-19T16:00+08:00",
+   "excerpt": "最后几周的最优解不是预测，是切换。从防守切到布局的触发条件、切换的比例与顺序，一张清单讲清楚。",
+   "tags": [
+    "年末布局",
+    "切换",
+    "策略"
+   ],
+   "readMinutes": 3,
+   "views": 23265,
+   "url": "/article/a168"
+  },
+  {
+   "slug": "a149",
+   "title": "消费复苏的成色单：必选、可选与服务的三层结构",
+   "category": "industry",
+   "author": "guqing",
+   "authorName": "顾青",
+   "publishedAt": "2026-12-19T15:40+08:00",
+   "excerpt": "消费数据的总量回升掩盖了三层结构的分化。必选稳、可选弱、服务强的格局下，消费股的选择逻辑从beta回归到细分alpha。",
+   "tags": [
+    "消费",
+    "复苏结构",
+    "行业观察"
+   ],
+   "readMinutes": 3,
+   "views": 45360,
+   "url": "/article/a149"
+  },
+  {
+   "slug": "a167",
+   "title": "数据图解：股息率排名的三个档位",
+   "category": "data",
+   "author": "editorial",
+   "authorName": "华股网编辑部",
+   "publishedAt": "2026-12-19T14:50+08:00",
+   "excerpt": "把全市场股息率排名切成三个档位，每个档位的陷阱与机会不同。高股息排名的前五页和最后一页，讲的完全相反的故事。",
+   "tags": [
+    "股息率",
+    "分红",
+    "数据图解"
+   ],
+   "readMinutes": 3,
+   "views": 47932,
+   "url": "/article/a167"
+  },
+  {
+   "slug": "a148",
+   "title": "数据图解：一年52周的市场心电图",
+   "category": "data",
+   "author": "editorial",
+   "authorName": "华股网编辑部",
+   "publishedAt": "2026-12-19T14:00+08:00",
+   "excerpt": "把全年52周的周线涨跌排成心电图，能看见情绪的峰谷与资金的季节。每一轮“这次不一样”的行情，在图上都是老熟人。",
+   "tags": [
+    "周线复盘",
+    "市场节奏",
+    "数据图解"
+   ],
+   "readMinutes": 3,
+   "views": 52979,
+   "url": "/article/a148"
+  },
+  {
+   "slug": "a129",
+   "title": "明年开局推演：三个锚与两套仓位方案",
+   "category": "strategy",
+   "author": "linwangshu",
+   "authorName": "林望舒",
+   "publishedAt": "2026-12-19T13:40+08:00",
+   "excerpt": "明年一季度的市场有三个锚：信贷数据、政策执行与年报预告。锚与锚之间的空窗期用什么仓位应对，值得提前写进预案。",
+   "tags": [
+    "年度策略",
+    "仓位",
+    "推演"
+   ],
+   "readMinutes": 3,
+   "views": 80210,
+   "url": "/article/a129"
+  },
+  {
+   "slug": "a166",
+   "title": "美股财报季前瞻：AI资本开支的回报验证期",
+   "category": "global",
+   "author": "gaoheming",
+   "authorName": "高鹤鸣",
+   "publishedAt": "2026-12-19T13:20+08:00",
+   "excerpt": "一月的财报季将首次完整检验AI资本开支的回报周期。资本开支的增速与云收入的增速之差，是明年全球科技股的核心矛盾。",
+   "tags": [
+    "美股",
+    "财报季",
+    "AI资本开支"
+   ],
+   "readMinutes": 3,
+   "views": 55551,
+   "url": "/article/a166"
+  },
+  {
+   "slug": "a165",
+   "title": "可转债的年末机会：双低策略的逻辑与边界",
+   "category": "fund",
+   "author": "xuqinghe",
+   "authorName": "许清和",
+   "publishedAt": "2026-12-19T11:50+08:00",
+   "excerpt": "双低转债策略的防守属性在年末重新被关注。但规则修改与市场扩容之后，双低策略的超额需要重新审视假设。",
+   "tags": [
+    "可转债",
+    "双低策略",
+    "固收+"
+   ],
+   "readMinutes": 3,
+   "views": 63170,
+   "url": "/article/a165"
+  },
+  {
+   "slug": "a147",
+   "title": "投资课堂｜为什么你的成本价毫无意义",
+   "category": "edu",
+   "author": "editorial",
+   "authorName": "华股网编辑部",
+   "publishedAt": "2026-12-19T11:20+08:00",
+   "excerpt": "成本价是你自己的记忆锚点，市场不认识它。解套思维、回本执念如何毁掉决策质量，以及用什么替代成本价思考。",
+   "tags": [
+    "行为金融",
+    "成本价",
+    "投资课堂"
+   ],
+   "readMinutes": 3,
+   "views": 74026,
+   "url": "/article/a147"
+  },
+  {
+   "slug": "a140",
+   "title": "管理层增持与减持的时间差：谁更了解公司",
+   "category": "company",
+   "author": "shenqinan",
+   "authorName": "沈其南",
+   "publishedAt": "2026-12-19T10:30+08:00",
+   "excerpt": "产业资本的买卖行为是最诚实的信号。把高管增持与重要股东减持的时间线放在一起，能看出内部人对估值的真实判断。",
+   "tags": [
+    "股东行为",
+    "产业资本",
+    "信号"
+   ],
+   "readMinutes": 3,
+   "views": 35931,
+   "url": "/article/a140"
+  },
+  {
+   "slug": "a164",
+   "title": "存货周转的体检报告：货压在谁家里",
+   "category": "company",
+   "author": "shenqinan",
+   "authorName": "沈其南",
+   "publishedAt": "2026-12-19T09:40+08:00",
+   "excerpt": "存货是资产还是负债，取决于它能不能卖出去。存货周转天数、结构与跌价准备的三角验证，识别报表里的库存风险。",
+   "tags": [
+    "存货",
+    "周转率",
+    "财报分析"
+   ],
+   "readMinutes": 3,
+   "views": 70789,
+   "url": "/article/a164"
+  },
+  {
+   "slug": "a128",
+   "title": "投资课堂｜资产配置为什么“无聊”才是对的",
+   "category": "edu",
+   "author": "editorial",
+   "authorName": "华股网编辑部",
+   "publishedAt": "2026-12-19T09:30+08:00",
+   "excerpt": "好的资产配置组合年化收益往往跑不过热门赛道，但它的最大回撤只有热门组合的三分之一。投资的胜负手是活得久，不是跑得快。",
+   "tags": [
+    "资产配置",
+    "再平衡",
+    "投资课堂"
+   ],
+   "readMinutes": 3,
+   "views": 9829,
+   "url": "/article/a128"
+  },
+  {
+   "slug": "a163",
+   "title": "低空经济的落地账：从政策热词到真实订单",
+   "category": "industry",
+   "author": "guqing",
+   "authorName": "顾青",
+   "publishedAt": "2026-12-18T17:00+08:00",
+   "excerpt": "低空经济的政策催化密集，但产业链的真实收入还很小。从适航取证到商业闭环的距离，决定了这个主题的投资节奏。",
+   "tags": [
+    "低空经济",
+    "无人机",
+    "主题投资"
+   ],
+   "readMinutes": 3,
+   "views": 17456,
+   "url": "/article/a163"
+  },
+  {
+   "slug": "a139",
+   "title": "主线与杂音：如何在轮动中守住核心仓位",
+   "category": "strategy",
+   "author": "linwangshu",
+   "authorName": "林望舒",
+   "publishedAt": "2026-12-18T17:00+08:00",
+   "excerpt": "轮动市里最大的亏损来源不是追高，而是频繁换股把核心仓位磨没了。区分主线与杂音的标准，是资金持续性与业绩验证。",
+   "tags": [
+    "主线",
+    "仓位纪律",
+    "轮动"
+   ],
+   "readMinutes": 3,
+   "views": 19407,
+   "url": "/article/a139"
+  },
+  {
+   "slug": "a146",
+   "title": "全球央行储备的去美元化：慢变量里的快影响",
+   "category": "global",
+   "author": "gaoheming",
+   "authorName": "高鹤鸣",
+   "publishedAt": "2026-12-18T16:20+08:00",
+   "excerpt": "黄金在储备中的占比创数十年新高，美元份额的下滑是十年尺度的慢变量。但慢变量跨越阈值时会引发资产定价的重估。",
+   "tags": [
+    "去美元化",
+    "储备资产",
+    "黄金"
+   ],
+   "readMinutes": 3,
+   "views": 3645,
+   "url": "/article/a146"
+  },
+  {
+   "slug": "a127",
+   "title": "数据图解：换手率地图里的主力迁徙路线",
+   "category": "data",
+   "author": "editorial",
+   "authorName": "华股网编辑部",
+   "publishedAt": "2026-12-18T15:50+08:00",
+   "excerpt": "把全部A股的换手率变化画成地图，资金迁徙的路线一目了然。高换手聚集区与低换手洼地，各自讲述不同的故事。",
+   "tags": [
+    "换手率",
+    "资金迁徙",
+    "数据图解"
+   ],
+   "readMinutes": 3,
+   "views": 17448,
+   "url": "/article/a127"
+  },
+  {
+   "slug": "a162",
+   "title": "就业与收入的传导链：消费修复的最后一公里",
+   "category": "macro",
+   "author": "zhouzhenghong",
+   "authorName": "周正弘",
+   "publishedAt": "2026-12-18T14:40+08:00",
+   "excerpt": "消费数据回暖的可持续性，最终取决于就业与收入的传导。失业率、居民可支配收入与储蓄率的三条曲线，是消费股的先行指标。",
+   "tags": [
+    "就业",
+    "收入",
+    "消费传导"
+   ],
+   "readMinutes": 3,
+   "views": 25075,
+   "url": "/article/a162"
+  },
+  {
+   "slug": "a138",
+   "title": "数据图解：分析师预期调整的方向比目标价有用",
+   "category": "data",
+   "author": "editorial",
+   "authorName": "华股网编辑部",
+   "publishedAt": "2026-12-18T14:10+08:00",
+   "excerpt": "目标价经常被打脸，但盈利预期的调整方向很少骗人。把卖方预期的修正轨迹画出来，比看任何评级都接近真相。",
+   "tags": [
+    "分析师预期",
+    "一致预期",
+    "数据方法"
+   ],
+   "readMinutes": 3,
+   "views": 11788,
+   "url": "/article/a138"
+  },
+  {
+   "slug": "a145",
+   "title": "研发费用资本化的魔术：一个会计选择的利润影响",
+   "category": "company",
+   "author": "shenqinan",
+   "authorName": "沈其南",
+   "publishedAt": "2026-12-18T13:40+08:00",
+   "excerpt": "同样的研发投入，资本化与费用化的利润结果差出一半。识别报表里的研发会计政策，是看科技股财报的必备技能。",
+   "tags": [
+    "研发费用",
+    "会计政策",
+    "财报分析"
+   ],
+   "readMinutes": 3,
+   "views": 58788,
+   "url": "/article/a145"
+  },
+  {
+   "slug": "a126",
+   "title": "大股东增持公告的三种成色：护盘、表态还是真底部",
+   "category": "company",
+   "author": "shenqinan",
+   "authorName": "沈其南",
+   "publishedAt": "2026-12-18T13:20+08:00",
+   "excerpt": "增持公告密集出现时，市场情绪会瞬间回暖。但增持金额、资金来源与后续动作，三种成色对应三种后续走势。",
+   "tags": [
+    "增持",
+    "股东行为",
+    "公司观察"
+   ],
+   "readMinutes": 3,
+   "views": 25067,
+   "url": "/article/a126"
+  },
+  {
+   "slug": "a161",
+   "title": "投资课堂｜分红、送转、配股：除权除息一次讲清",
+   "category": "edu",
+   "author": "editorial",
+   "authorName": "华股网编辑部",
+   "publishedAt": "2026-12-18T11:30+08:00",
+   "excerpt": "分红后股价为什么会跌，送转为什么不是利好，配股为什么可以无视。除权除息的账算清楚，就不会被文字游戏收割。",
+   "tags": [
+    "除权除息",
+    "分红",
+    "投资课堂"
+   ],
+   "readMinutes": 3,
+   "views": 32694,
+   "url": "/article/a161"
+  },
+  {
+   "slug": "a137",
+   "title": "投资课堂｜复利为什么需要“不亏”做前提：算术的真相",
+   "category": "edu",
+   "author": "editorial",
+   "authorName": "华股网编辑部",
+   "publishedAt": "2026-12-18T10:40+08:00",
+   "excerpt": "年化20%连续十年是62倍，但一次50%的回撤需要翻倍才能回本。复利的敌人不是低收益，是中断。理解回撤的不对称性是一切的起点。",
+   "tags": [
+    "复利",
+    "回撤",
+    "投资课堂"
+   ],
+   "readMinutes": 3,
+   "views": 65121,
+   "url": "/article/a137"
+  },
+  {
+   "slug": "a160",
+   "title": "杠杆资金的边界：两融规模上限在哪里",
+   "category": "strategy",
+   "author": "linwangshu",
+   "authorName": "林望舒",
+   "publishedAt": "2026-12-18T10:10+08:00",
+   "excerpt": "保证金降档打开了杠杆空间，但融资余额的历史峰值才是真正的天花板。测算杠杆边界，是判断行情高度与回撤深度的前提。",
+   "tags": [
+    "两融",
+    "杠杆",
+    "边界测算"
+   ],
+   "readMinutes": 3,
+   "views": 40313,
+   "url": "/article/a160"
+  },
+  {
+   "slug": "a144",
+   "title": "量能与情绪的两张温度计：本周市场温度读数",
+   "category": "strategy",
+   "author": "linwangshu",
+   "authorName": "林望舒",
+   "publishedAt": "2026-12-18T09:50+08:00",
+   "excerpt": "成交额、换手率、涨停家数与融资增速，四张温度计拼出市场的真实温度。读数比观点可靠，温度比预测实用。",
+   "tags": [
+    "市场温度",
+    "量能",
+    "情绪指标"
+   ],
+   "readMinutes": 3,
+   "views": 66407,
+   "url": "/article/a144"
+  },
+  {
+   "slug": "a125",
+   "title": "财政前置的下一年：专项债额度与超长期特别国债的观察",
+   "category": "macro",
+   "author": "zhouzhenghong",
+   "authorName": "周正弘",
+   "publishedAt": "2026-12-18T09:40+08:00",
+   "excerpt": "明年的财政叙事已经能看出轮廓：前置发力、投向切换与化债约束下的项目筛选。三个观察点决定基建与消费的边际。",
+   "tags": [
+    "财政政策",
+    "专项债",
+    "宏观"
+   ],
+   "readMinutes": 3,
+   "views": 32686,
+   "url": "/article/a125"
+  },
+  {
+   "slug": "a136",
+   "title": "东南亚市场的资本故事：估值便宜就够了吗",
+   "category": "global",
+   "author": "gaoheming",
+   "authorName": "高鹤鸣",
+   "publishedAt": "2026-12-17T16:50+08:00",
+   "excerpt": "越南、印尼市场的流动性故事讲了多年，外资的回流却总是浅尝辄止。治理结构、汇率稳定与外资可得性，三道门槛决定资金去留。",
+   "tags": [
+    "东南亚",
+    "新兴市场",
+    "全球配置"
+   ],
+   "readMinutes": 3,
+   "views": 57502,
+   "url": "/article/a136"
+  },
+  {
+   "slug": "a159",
+   "title": "化工品价差复盘：哪些品种在悄悄变好",
+   "category": "industry",
+   "author": "guqing",
+   "authorName": "顾青",
+   "publishedAt": "2026-12-17T16:40+08:00",
+   "excerpt": "化工板块的总量数据平淡，但细分品种的价差分化剧烈。供给格局好、需求有增量的品种，价差修复已经走了一半。",
+   "tags": [
+    "化工",
+    "价差",
+    "细分品种"
+   ],
+   "readMinutes": 3,
+   "views": 67693,
+   "url": "/article/a159"
+  },
+  {
+   "slug": "a143",
+   "title": "主动基金与指数的十年之约：超额还在吗",
+   "category": "fund",
+   "author": "xuqinghe",
+   "authorName": "许清和",
+   "publishedAt": "2026-12-17T16:30+08:00",
+   "excerpt": "拉足十年数据看主动权益基金对指数的超额，结论比争论更冷静：头部管理人超额显著，中位数跑赢指数的比例在下降。",
+   "tags": [
+    "主动基金",
+    "指数",
+    "业绩归因"
+   ],
+   "readMinutes": 3,
+   "views": 43550,
+   "url": "/article/a143"
+  },
+  {
+   "slug": "a124",
+   "title": "美债收益率曲线的信号：倒挂解除之后看什么",
+   "category": "global",
+   "author": "gaoheming",
+   "authorName": "高鹤鸣",
+   "publishedAt": "2026-12-17T16:00+08:00",
+   "excerpt": "收益率曲线倒挂解除历来被视为衰退预警的尾声而非开始。但这一次曲线陡峭化的驱动是供给还是增长，决定了信号的方向。",
+   "tags": [
+    "美债",
+    "收益率曲线",
+    "衰退信号"
+   ],
+   "readMinutes": 3,
+   "views": 40305,
+   "url": "/article/a124"
+  },
+  {
+   "slug": "a158",
+   "title": "数据图解：估值分位地图里的高低切换线索",
+   "category": "data",
+   "author": "editorial",
+   "authorName": "华股网编辑部",
+   "publishedAt": "2026-12-17T14:20+08:00",
+   "excerpt": "把31个行业的估值分位画成地图，高位与低位的组合关系里藏着高低切换的概率线索。极端分位的行业，赔率结构最清晰。",
+   "tags": [
+    "估值分位",
+    "高低切换",
+    "数据图解"
+   ],
+   "readMinutes": 3,
+   "views": 60074,
+   "url": "/article/a158"
+  },
+  {
+   "slug": "a135",
+   "title": "农业链的价格周期：猪价的下半年剧本与饲料链",
+   "category": "industry",
+   "author": "guqing",
+   "authorName": "顾青",
+   "publishedAt": "2026-12-17T14:00+08:00",
+   "excerpt": "猪价的季节波动叠加产能去化节奏，决定了养殖链的利润分布。饲料与动保环节的机会，往往藏在养殖利润的传导时滞里。",
+   "tags": [
+    "养殖",
+    "猪价",
+    "农业"
+   ],
+   "readMinutes": 3,
+   "views": 49883,
+   "url": "/article/a135"
+  },
+  {
+   "slug": "a142",
+   "title": "航运运价的季节曲线：年末旺季的成色与明年产能",
+   "category": "industry",
+   "author": "guqing",
+   "authorName": "顾青",
+   "publishedAt": "2026-12-17T13:30+08:00",
+   "excerpt": "集运运价的年末旺季波动与红海绕行的扰动叠加。比运价更重要的是运力供给表——明年交付的船，比今年的货更值得盯。",
+   "tags": [
+    "航运",
+    "集运",
+    "运力供给"
+   ],
+   "readMinutes": 3,
+   "views": 51169,
+   "url": "/article/a142"
+  },
+  {
+   "slug": "a123",
+   "title": "基金定投的止盈难题：目标止盈法还有效吗",
+   "category": "fund",
+   "author": "xuqinghe",
+   "authorName": "许清和",
+   "publishedAt": "2026-12-17T13:10+08:00",
+   "excerpt": "“定投不止盈，等于坐过山车”是流行说法，但目标止盈的参数选择决定了它是纪律还是枷锁。动态止盈与估值止盈的对比值得一看。",
+   "tags": [
+    "基金定投",
+    "止盈",
+    "方法论"
+   ],
+   "readMinutes": 3,
+   "views": 47924,
+   "url": "/article/a123"
+  },
+  {
+   "slug": "a134",
+   "title": "QDII基金额度观察：全球配置的入场券还紧张吗",
+   "category": "fund",
+   "author": "xuqinghe",
+   "authorName": "许清和",
+   "publishedAt": "2026-12-17T10:20+08:00",
+   "excerpt": "额度约束曾让部分QDII长期限购或高溢价。额度放松的品种与依然紧张的品种，定价逻辑完全不同，别把溢价当收益。",
+   "tags": [
+    "QDII",
+    "全球配置",
+    "溢价"
+   ],
+   "readMinutes": 3,
+   "views": 42264,
+   "url": "/article/a134"
+  },
+  {
+   "slug": "a141",
+   "title": "货币政策的下一程：数量与价格的分工",
+   "category": "macro",
+   "author": "zhouzhenghong",
+   "authorName": "周正弘",
+   "publishedAt": "2026-12-17T10:00+08:00",
+   "excerpt": "利率工具的空间收窄后，数量型工具与结构性工具的分工越来越清晰。理解货币政策框架的转型，才能读懂流动性传导的每个环节。",
+   "tags": [
+    "货币政策",
+    "流动性",
+    "宏观框架"
+   ],
+   "readMinutes": 3,
+   "views": 28312,
+   "url": "/article/a141"
+  },
+  {
+   "slug": "a157",
+   "title": "投资课堂｜信息茧房是怎么毁掉散户决策的",
+   "category": "edu",
+   "author": "editorial",
+   "authorName": "华股网编辑部",
+   "publishedAt": "2026-12-17T09:50+08:00",
+   "excerpt": "算法推荐让你看到的每只股票都在涨，每个声音都在喊持有。识别信息茧房的三个方法，比学任何技术指标都救钱。",
+   "tags": [
+    "信息茧房",
+    "行为偏差",
+    "投资课堂"
+   ],
+   "readMinutes": 3,
+   "views": 39027,
+   "url": "/article/a157"
+  },
+  {
+   "slug": "a122",
+   "title": "储能出海：欧洲户储去库存之后，大储接棒了",
+   "category": "industry",
+   "author": "guqing",
+   "authorName": "顾青",
+   "publishedAt": "2026-12-17T09:30+08:00",
+   "excerpt": "欧洲户用储能经历了漫长的去库存，大型储能招标则进入放量期。同一批厂商的业绩曲线，正在两个市场之间切换重心。",
+   "tags": [
+    "储能",
+    "出海",
+    "大储"
+   ],
+   "readMinutes": 3,
+   "views": 55543,
+   "url": "/article/a122"
+  },
+  {
+   "slug": "a156",
+   "title": "跨境资金流动的新管道：债券通与互换通的增量",
+   "category": "global",
+   "author": "gaoheming",
+   "authorName": "高鹤鸣",
+   "publishedAt": "2026-12-16T17:10+08:00",
+   "excerpt": "股市互联互通之外的债券通、互换通持续扩容。债市开放的增量里，藏着人民币资产定价权迁移的长期叙事。",
+   "tags": [
+    "债券通",
+    "互换通",
+    "债市开放"
+   ],
+   "readMinutes": 3,
+   "views": 31408,
+   "url": "/article/a156"
+  },
+  {
+   "slug": "a133",
+   "title": "现金分红的四种成色：谁在真回报股东",
+   "category": "company",
+   "author": "shenqinan",
+   "authorName": "沈其南",
+   "publishedAt": "2026-12-16T16:40+08:00",
+   "excerpt": "分红公告越来越密集，但分红的可持续性取决于自由现金流而不是利润表。四种成色的分红，对应四种不同的公司治理水平。",
+   "tags": [
+    "分红",
+    "现金流",
+    "股东回报"
+   ],
+   "readMinutes": 3,
+   "views": 17597,
+   "url": "/article/a133"
+  },
+  {
+   "slug": "a121",
+   "title": "年末最后两周的日历规律：红包行情与结账压力",
+   "category": "strategy",
+   "author": "linwangshu",
+   "authorName": "林望舒",
+   "publishedAt": "2026-12-16T16:20+08:00",
+   "excerpt": "最后两周同时存在两种力量：跨年红包预期与机构结账压力。历史上的统计显示，指数的确定性高于个股，尾盘波动大于早盘。",
+   "tags": [
+    "日历效应",
+    "年末行情",
+    "资金"
+   ],
+   "readMinutes": 3,
+   "views": 63162,
+   "url": "/article/a121"
+  },
+  {
+   "slug": "a155",
+   "title": "合同负债的隐藏信息：客户用预付款投的票",
+   "category": "company",
+   "author": "shenqinan",
+   "authorName": "沈其南",
+   "publishedAt": "2026-12-16T15:50+08:00",
+   "excerpt": "合同负债是客户用真金白银表达的订单意愿。这个科目的环比变化，比管理层的业绩指引诚实得多。",
+   "tags": [
+    "合同负债",
+    "订单",
+    "财报细读"
+   ],
+   "readMinutes": 3,
+   "views": 54265,
+   "url": "/article/a155"
+  },
+  {
+   "slug": "a132",
+   "title": "出口数据的两条暗线：份额与价格谁在撑增速",
+   "category": "macro",
+   "author": "zhouzhenghong",
+   "authorName": "周正弘",
+   "publishedAt": "2026-12-16T13:50+08:00",
+   "excerpt": "出口增速的韧性背后，一部分是全球份额的持续抬升，一部分是价格战的代价。两条暗线的可持续性完全不同。",
+   "tags": [
+    "出口",
+    "贸易",
+    "宏观数据"
+   ],
+   "readMinutes": 3,
+   "views": 9978,
+   "url": "/article/a132"
+  },
+  {
+   "slug": "a120",
+   "title": "商誉减值年报预演：哪些板块的雷还没排完",
+   "category": "company",
+   "author": "shenqinan",
+   "authorName": "沈其南",
+   "publishedAt": "2026-12-16T13:30+08:00",
+   "excerpt": "年报季的商誉减值测试是最后一道雷区。并购潮年代留下的商誉，在业绩承诺期满的公司里风险集中释放。",
+   "tags": [
+    "商誉",
+    "减值",
+    "年报季"
+   ],
+   "readMinutes": 3,
+   "views": 70781,
+   "url": "/article/a120"
+  },
+  {
+   "slug": "a154",
+   "title": "权重股的护盘与题材的活跃：指数失真怎么应对",
+   "category": "strategy",
+   "author": "linwangshu",
+   "authorName": "林望舒",
+   "publishedAt": "2026-12-16T13:00+08:00",
+   "excerpt": "权重护盘让指数难看不上去，题材活跃让赚钱效应扩散不均衡。指数失真期的账户管理，要从盯指数切换到盯结构。",
+   "tags": [
+    "指数失真",
+    "结构行情",
+    "策略"
+   ],
+   "readMinutes": 3,
+   "views": 46646,
+   "url": "/article/a154"
+  },
+  {
+   "slug": "a131",
+   "title": "板块轮动的加速度：为什么今年的切换越来越快",
+   "category": "strategy",
+   "author": "linwangshu",
+   "authorName": "林望舒",
+   "publishedAt": "2026-12-16T10:30+08:00",
+   "excerpt": "轮动周期从数周压缩到数日，背后是信息传播与量化资金的共同作用。跟轮动的玩家越来越难，配置型投资者反而受益。",
+   "tags": [
+    "板块轮动",
+    "量化",
+    "策略"
+   ],
+   "readMinutes": 3,
+   "views": 80359,
+   "url": "/article/a131"
+  },
+  {
+   "slug": "a119",
+   "title": "投资课堂｜如何读一份券商研报：五分钟拆解框架",
+   "category": "edu",
+   "author": "editorial",
+   "authorName": "华股网编辑部",
+   "publishedAt": "2026-12-16T09:50+08:00",
+   "excerpt": "研报的价值不在结论在框架。五分钟把一篇研报拆成逻辑链、数据源和利益冲突三部分，你就比80%的读者会用了。",
+   "tags": [
+    "研报",
+    "投资方法",
+    "投资课堂"
+   ],
+   "readMinutes": 3,
+   "views": 10353,
+   "url": "/article/a119"
+  },
+  {
+   "slug": "a153",
+   "title": "基金费率改革之后：省钱效应到底有多大",
+   "category": "fund",
+   "author": "xuqinghe",
+   "authorName": "许清和",
+   "publishedAt": "2026-12-16T09:40+08:00",
+   "excerpt": "费率下调直接改善长期持有人的复利曲线。把万五与万十二的差距放到二十年里看，省下的费用比多数人的选股alpha还大。",
+   "tags": [
+    "基金费率",
+    "成本",
+    "长期投资"
+   ],
+   "readMinutes": 3,
+   "views": 69503,
+   "url": "/article/a153"
+  },
+  {
+   "slug": "a152",
+   "title": "半导体设备国产化：从验证到复购的惊险一跃",
+   "category": "industry",
+   "author": "guqing",
+   "authorName": "顾青",
+   "publishedAt": "2026-12-15T17:00+08:00",
+   "excerpt": "国产设备在部分环节的市占率已过半，但从首台验证到批量复购之间隔着良率与服务的鸿沟。跨过这道坎的公司，估值体系会重估。",
+   "tags": [
+    "半导体设备",
+    "国产化",
+    "产业链"
+   ],
+   "readMinutes": 3,
+   "views": 61884,
+   "url": "/article/a152"
+  },
+  {
+   "slug": "a118",
+   "title": "春季躁动的提前布局：历史剧本与今年差异",
+   "category": "strategy",
+   "author": "linwangshu",
+   "authorName": "林望舒",
+   "publishedAt": "2026-12-15T16:40+08:00",
+   "excerpt": "春季躁动的三个历史前提——流动性宽松、业绩真空、政策预期——今年都有苗头。但今年的两个新变量可能改变节奏。",
+   "tags": [
+    "春季躁动",
+    "布局",
+    "策略"
+   ],
+   "readMinutes": 3,
+   "views": 80734,
+   "url": "/article/a118"
+  },
+  {
+   "slug": "a151",
+   "title": "工业利润的拐点确认：三个行业的接力证据",
+   "category": "macro",
+   "author": "zhouzhenghong",
+   "authorName": "周正弘",
+   "publishedAt": "2026-12-15T14:30+08:00",
+   "excerpt": "规模以上工业利润的累计增速转正，背后是装备、电子与公用三个行业的接力。利润拐点的确认，比预测拐点更有交易价值。",
+   "tags": [
+    "工业利润",
+    "盈利周期",
+    "宏观"
+   ],
+   "readMinutes": 3,
+   "views": 6741,
+   "url": "/article/a151"
+  },
+  {
+   "slug": "a117",
+   "title": "数据图解：破净修复的长名单里藏着什么行业密码",
+   "category": "data",
+   "author": "editorial",
+   "authorName": "华股网编辑部",
+   "publishedAt": "2026-12-15T13:10+08:00",
+   "excerpt": "PB低于1的公司名单年年很长，但修复行情从来不是雨露均沾。股权性质、ROE拐点与市值管理考核，三个变量决定谁能上修复名单。",
+   "tags": [
+    "破净",
+    "估值修复",
+    "数据图解"
+   ],
+   "readMinutes": 3,
+   "views": 42639,
+   "url": "/article/a117"
+  },
+  {
+   "slug": "a116",
+   "title": "物价数据的两个信号：CPI温和回升与PPI降幅收窄",
+   "category": "macro",
+   "author": "zhouzhenghong",
+   "authorName": "周正弘",
+   "publishedAt": "2026-12-15T09:40+08:00",
+   "excerpt": "CPI回到温和区间、PPI降幅收窄，再通胀的轮廓在形成。但PPI转正的最后一公里，取决于地产链与产能治理的合力。",
+   "tags": [
+    "CPI",
+    "PPI",
+    "再通胀"
+   ],
+   "readMinutes": 3,
+   "views": 35020,
+   "url": "/article/a116"
+  },
+  {
+   "slug": "a115",
+   "title": "黄金的下一站：央行购金与实际利率的赛跑",
+   "category": "global",
+   "author": "gaoheming",
+   "authorName": "高鹤鸣",
+   "publishedAt": "2026-12-14T16:10+08:00",
+   "excerpt": "金价创新高之后，多空逻辑都在升温。央行购金提供底部支撑，但实际利率走向决定上方空间，两者不是简单的对立关系。",
+   "tags": [
+    "黄金",
+    "央行购金",
+    "实际利率"
+   ],
+   "readMinutes": 3,
+   "views": 57877,
+   "url": "/article/a115"
+  },
+  {
+   "slug": "a114",
+   "title": "电网投资的结构性机会：主网、配网与数智化的三段",
+   "category": "industry",
+   "author": "guqing",
+   "authorName": "顾青",
+   "publishedAt": "2026-12-14T13:40+08:00",
+   "excerpt": "电网投资连续多年创新高，但增量在三段之间的分布很不均匀。配网智能化与数智化调度的增速显著快于主网传统设备。",
+   "tags": [
+    "电网",
+    "特高压",
+    "配电"
+   ],
+   "readMinutes": 3,
+   "views": 50258,
+   "url": "/article/a114"
+  },
+  {
+   "slug": "a113",
+   "title": "养老目标基金五年观察：Y份额的税优账怎么算",
+   "category": "fund",
+   "author": "xuqinghe",
+   "authorName": "许清和",
+   "publishedAt": "2026-12-14T09:30+08:00",
+   "excerpt": "个人养老金账户的税优是确定的，但产品选择、持有期限与领取税率共同决定实际收益。把这笔账算清楚再决定要不要投。",
+   "tags": [
+    "养老基金",
+    "个人养老金",
+    "税优"
+   ],
+   "readMinutes": 3,
+   "views": 12163,
+   "url": "/article/a113"
+  },
+  {
+   "slug": "a112",
+   "title": "业绩预告里的五种“文字游戏”：预增不等于利好",
+   "category": "company",
+   "author": "shenqinan",
+   "authorName": "沈其南",
+   "publishedAt": "2026-12-13T16:30+08:00",
+   "excerpt": "同比预增100%可能只是去年基数太低，非经常性损益、会计估计变更、追溯调整，都能让预告数字失真。读预告要看扣非和现金流。",
+   "tags": [
+    "业绩预告",
+    "财报分析",
+    "公司研究"
+   ],
+   "readMinutes": 3,
+   "views": 4544,
+   "url": "/article/a112"
+  },
+  {
+   "slug": "a111",
+   "title": "缩量阴跌还是洗盘：四个维度区分调整的性质",
+   "category": "strategy",
+   "author": "linwangshu",
+   "authorName": "林望舒",
+   "publishedAt": "2026-12-13T14:00+08:00",
+   "excerpt": "同样是回调，缩量阴跌和放量洗盘的后续走势完全不同。量价结构、板块接力、杠杆资金与消息面，四个维度拼出调整的性质。",
+   "tags": [
+    "回调",
+    "量价分析",
+    "策略"
+   ],
+   "readMinutes": 3,
+   "views": 27401,
+   "url": "/article/a111"
+  },
+  {
+   "slug": "a110",
+   "title": "人民币汇率的两难：稳汇率与宽内部的平衡术",
+   "category": "macro",
+   "author": "zhouzhenghong",
+   "authorName": "周正弘",
+   "publishedAt": "2026-12-13T10:10+08:00",
+   "excerpt": "美联储利率路径反复的年份，人民币汇率政策的目标函数始终是双目标的平衡。理解这个框架，才不会对单日波动过度反应。",
+   "tags": [
+    "汇率",
+    "货币政策",
+    "宏观"
+   ],
+   "readMinutes": 3,
+   "views": 19782,
+   "url": "/article/a110"
+  },
+  {
+   "slug": "a109",
+   "title": "消费电子备货季观察：AI终端的故事进到供应链了吗",
+   "category": "industry",
+   "author": "guqing",
+   "authorName": "顾青",
+   "publishedAt": "2026-12-12T16:00+08:00",
+   "excerpt": "年末备货季的传统旺季叠加AI换机预期，供应链的排产数据比发布会更能说明问题。端侧AI的真实拉动还要看换机周期的数据。",
+   "tags": [
+    "消费电子",
+    "AI终端",
+    "供应链"
+   ],
+   "readMinutes": 3,
+   "views": 31924,
+   "url": "/article/a109"
+  },
+  {
+   "slug": "a108",
+   "title": "投资课堂｜止损到底设多少：从波动率出发的三种方法",
+   "category": "edu",
+   "author": "editorial",
+   "authorName": "华股网编辑部",
+   "publishedAt": "2026-12-12T13:30+08:00",
+   "excerpt": "固定百分比止损是最流行也最粗糙的方法。从标的自身波动率出发设止损，才能让止损不被噪音触发、不被趋势甩掉。",
+   "tags": [
+    "止损",
+    "波动率",
+    "投资课堂"
+   ],
+   "readMinutes": 3,
+   "views": 39543,
+   "url": "/article/a108"
+  },
+  {
+   "slug": "a107",
+   "title": "跨境理财通扩容之后：南向北向的钱通道变宽意味着什么",
+   "category": "global",
+   "author": "gaoheming",
+   "authorName": "高鹤鸣",
+   "publishedAt": "2026-12-12T09:50+08:00",
+   "excerpt": "额度提升与产品扩容让跨境资产配置更顺滑。通道变宽的中长期结果是估值体系的双向渗透，短期则是资金流动的同步性增强。",
+   "tags": [
+    "跨境资金",
+    "理财通",
+    "互联互通"
+   ],
+   "readMinutes": 3,
+   "views": 33734,
+   "url": "/article/a107"
+  },
+  {
+   "slug": "a106",
+   "title": "数据图解：两融、ETF与新增开户的三条资金曲线",
+   "category": "data",
+   "author": "editorial",
+   "authorName": "华股网编辑部",
+   "publishedAt": "2026-12-11T15:40+08:00",
+   "excerpt": "判断增量资金的成色，看三条曲线就够了：两融是杠杆钱，ETF是配置钱，新增开户是入场钱。三条线的组合决定行情性质。",
+   "tags": [
+    "资金面",
+    "数据图解",
+    "增量资金"
+   ],
+   "readMinutes": 3,
+   "views": 41353,
+   "url": "/article/a106"
+  },
+  {
+   "slug": "a105",
+   "title": "分红险与险资举牌：保险公司为什么开始买股票",
+   "category": "company",
+   "author": "shenqinan",
+   "authorName": "沈其南",
+   "publishedAt": "2026-12-11T13:20+08:00",
+   "excerpt": "偿二代二期之后，险资权益配置的结构变化明显。高股息资产被持续增持，背后是负债端成本与会计规则的双重约束。",
+   "tags": [
+    "险资",
+    "举牌",
+    "高股息"
+   ],
+   "readMinutes": 3,
+   "views": 18496,
+   "url": "/article/a105"
+  },
+  {
+   "slug": "a104",
+   "title": "下周策略：年报预告窗口开启，题材与业绩谁主导",
+   "category": "strategy",
+   "author": "linwangshu",
+   "authorName": "林望舒",
+   "publishedAt": "2026-12-11T09:40+08:00",
+   "excerpt": "12月中旬起业绩预告陆续披露，市场定价锚从题材回归业绩。历史上这个窗口小市值题材的胜率会系统性下降。",
+   "tags": [
+    "下周策略",
+    "业绩预告",
+    "风格"
+   ],
+   "readMinutes": 3,
+   "views": 26115,
+   "url": "/article/a104"
+  },
+  {
+   "slug": "a103",
+   "title": "债券基金的年末体检：久期、杠杆与信用下沉",
+   "category": "fund",
+   "author": "xuqinghe",
+   "authorName": "许清和",
+   "publishedAt": "2026-12-10T16:10+08:00",
+   "excerpt": "牛市里的债基业绩排名，往往奖励最激进的操作。年末体检三件事：久期是不是拉长到极致、杠杆是不是顶格、信用债里下沉有多深。",
+   "tags": [
+    "债基",
+    "久期",
+    "风险控制"
+   ],
+   "readMinutes": 3,
+   "views": 64210,
+   "url": "/article/a103"
+  },
+  {
+   "slug": "a102",
+   "title": "AI算力租赁的生意模型：重资产模式的三个生死线",
+   "category": "industry",
+   "author": "guqing",
+   "authorName": "顾青",
+   "publishedAt": "2026-12-10T13:50+08:00",
+   "excerpt": "算力租赁看起来是卖水人的好生意，但重资产、高折旧、价格战的组合意味着高淘汰率。三条生死线决定谁能活到下一轮。",
+   "tags": [
+    "AI算力",
+    "算力租赁",
+    "商业模式"
+   ],
+   "readMinutes": 3,
+   "views": 71829,
+   "url": "/article/a102"
+  },
+  {
+   "slug": "a101",
+   "title": "中央经济工作会议逐句读：房地产与消费的提法变化",
+   "category": "macro",
+   "author": "zhouzhenghong",
+   "authorName": "周正弘",
+   "publishedAt": "2026-12-10T09:30+08:00",
+   "excerpt": "每年会议文本的措辞变化都是政策转向的密码。今年房地产与消费的表述调整，藏着明年两条政策主线的雏形。",
+   "tags": [
+    "中央经济工作会议",
+    "政策",
+    "房地产"
+   ],
+   "readMinutes": 3,
+   "views": 48972,
+   "url": "/article/a101"
+  },
+  {
+   "slug": "a100",
+   "title": "年度全球市场盘点：分化是唯一的共识",
+   "category": "global",
+   "author": "gaoheming",
+   "authorName": "高鹤鸣",
+   "publishedAt": "2026-12-09T17:40+08:00",
+   "excerpt": "美股估值高企与欧洲补库周期、日本治理红利与新兴市场货币压力，今年的全球市场没有普涨只有分化。资金的选择逻辑值得复盘。",
+   "tags": [
+    "全球盘点",
+    "资产配置",
+    "分化"
+   ],
+   "readMinutes": 3,
+   "views": 56591,
+   "url": "/article/a100"
+  },
+  {
+   "slug": "a99",
+   "title": "风格切换的确认信号：不是感觉，是四个数据",
+   "category": "strategy",
+   "author": "linwangshu",
+   "authorName": "林望舒",
+   "publishedAt": "2026-12-09T16:20+08:00",
+   "excerpt": "“感觉风格要切换了”是散户最常见的误判。大小盘、成长价值、高低切三种切换，各有可验证的数据信号。",
+   "tags": [
+    "风格切换",
+    "数据信号",
+    "策略"
+   ],
+   "readMinutes": 3,
+   "views": 76594,
+   "url": "/article/a99"
+  },
+  {
+   "slug": "a98",
+   "title": "投资课堂｜仓位管理的第一性原理：为什么 Kelly 公式不实用",
+   "category": "edu",
+   "author": "editorial",
+   "authorName": "华股网编辑部",
+   "publishedAt": "2026-12-09T13:10+08:00",
+   "excerpt": "凯利公式给出的最优仓位几乎没人能执行。理解它的局限，才能明白为什么“半仓信仰”和定投纪律更适合普通人。",
+   "tags": [
+    "仓位管理",
+    "凯利公式",
+    "投资课堂"
+   ],
+   "readMinutes": 3,
+   "views": 6213,
+   "url": "/article/a98"
+  },
+  {
+   "slug": "a97",
+   "title": "机器人产业链降温了吗：从展会订单到量产爬坡",
+   "category": "industry",
+   "author": "guqing",
+   "authorName": "顾青",
+   "publishedAt": "2026-12-09T09:40+08:00",
+   "excerpt": "人形机器人板块的波动本质是预期差管理。展会热度降温不等于产业降温，量产爬坡的时间表才是板块的锚。",
+   "tags": [
+    "机器人",
+    "人形机器人",
+    "量产"
+   ],
+   "readMinutes": 3,
+   "views": 13832,
+   "url": "/article/a97"
+  },
+  {
+   "slug": "a96",
+   "title": "一图盘点：年内涨幅前十与后十行业的共同点",
+   "category": "data",
+   "author": "editorial",
+   "authorName": "华股网编辑部",
+   "publishedAt": "2026-12-08T15:50+08:00",
+   "excerpt": "把年内表现最好与最差的行业并排放，会发现赢家都踩中了产业叙事，输家都卡在需求验证。叙事与验证的差距，就是估值的差距。",
+   "tags": [
+    "行业盘点",
+    "涨跌统计",
+    "数据图解"
+   ],
+   "readMinutes": 3,
+   "views": 21451,
+   "url": "/article/a96"
+  },
+  {
+   "slug": "a95",
+   "title": "存款利率下调的涟漪：钱会从银行流出来吗",
+   "category": "macro",
+   "author": "zhouzhenghong",
+   "authorName": "周正弘",
+   "publishedAt": "2026-12-08T13:40+08:00",
+   "excerpt": "存款利率再降后，储蓄搬家的老话题又被提起。但这一次，理财、保险与股市能接住的钱，规模完全不同。",
+   "tags": [
+    "存款利率",
+    "储蓄搬家",
+    "资产配置"
+   ],
+   "readMinutes": 3,
+   "views": 29070,
+   "url": "/article/a95"
+  },
+  {
+   "slug": "a94",
+   "title": "指数增强基金还香吗：超额收益的来源正在变化",
+   "category": "fund",
+   "author": "xuqinghe",
+   "authorName": "许清和",
+   "publishedAt": "2026-12-08T09:30+08:00",
+   "excerpt": "量化监管收紧后，指增产品的超额收益中枢下移。选指增，从看超额排名变成看超额稳定性与风格暴露。",
+   "tags": [
+    "指数增强",
+    "量化",
+    "基金选择"
+   ],
+   "readMinutes": 3,
+   "views": 36689,
+   "url": "/article/a94"
+  },
+  {
+   "slug": "a93",
+   "title": "并购重组年末升温：三种整合成功率最高的样本",
+   "category": "company",
+   "author": "shenqinan",
+   "authorName": "沈其南",
+   "publishedAt": "2026-12-07T16:00+08:00",
+   "excerpt": "政策鼓励并购重组的窗口期，公告数量明显回升。横向同行业整合、产业链上下游延伸与跨界转型，三类交易的后续表现差异巨大。",
+   "tags": [
+    "并购重组",
+    "整合",
+    "公司研究"
+   ],
+   "readMinutes": 3,
+   "views": 44308,
+   "url": "/article/a93"
+  },
+  {
+   "slug": "a92",
+   "title": "港股年末修复成色如何：南向资金撑起了多少",
+   "category": "global",
+   "author": "gaoheming",
+   "authorName": "高鹤鸣",
+   "publishedAt": "2026-12-07T13:30+08:00",
+   "excerpt": "恒指年内表现领先多数区域市场，但拆开成交结构，南向资金的贡献占比已接近历史极值。本地资金与外资的态度才是成色所在。",
+   "tags": [
+    "港股",
+    "南向资金",
+    "恒生指数"
+   ],
+   "readMinutes": 3,
+   "views": 51927,
+   "url": "/article/a92"
+  },
+  {
+   "slug": "a91",
+   "title": "跨年行情的三种剧本：估值切换能走多远",
+   "category": "strategy",
+   "author": "linwangshu",
+   "authorName": "林望舒",
+   "publishedAt": "2026-12-07T09:50+08:00",
+   "excerpt": "机构调仓换到明年估值体系，是跨年行情最扎实的动力。但剧本能不能演满，取决于成交额和增量资金给不给面子。",
+   "tags": [
+    "跨年行情",
+    "估值切换",
+    "策略"
+   ],
+   "readMinutes": 3,
+   "views": 59546,
+   "url": "/article/a91"
+  },
+  {
+   "slug": "a90",
+   "title": "光伏的反内卷之年：供给侧治理从文件到排产",
+   "category": "industry",
+   "author": "guqing",
+   "authorName": "顾青",
+   "publishedAt": "2026-12-06T14:40+08:00",
+   "excerpt": "行业自律限产、落后产能退出与价格企稳，三件事在年底同时出现苗头。但供给侧治理的成败，最终由现金流决定而不是由会议决定。",
+   "tags": [
+    "光伏",
+    "供给侧",
+    "产能出清"
+   ],
+   "readMinutes": 3,
+   "views": 67165,
+   "url": "/article/a90"
+  },
+  {
+   "slug": "a89",
+   "title": "地方化债进入下半场：基建链的业绩还能撑多久",
+   "category": "macro",
+   "author": "zhouzhenghong",
+   "authorName": "周正弘",
+   "publishedAt": "2026-12-06T10:20+08:00",
+   "excerpt": "隐债置换缓解了地方政府的现金流压力，应收账款质量的改善是真实的。但依赖政府订单的行业，要看清这次修复是一次性的还是可持续的。",
+   "tags": [
+    "化债",
+    "基建",
+    "应收账款"
+   ],
+   "readMinutes": 3,
+   "views": 15791,
+   "url": "/article/a89"
+  },
+  {
+   "slug": "a88",
+   "title": "年内IPO与再融资盘点：融资端的变化藏着政策意图",
+   "category": "data",
+   "author": "editorial",
+   "authorName": "华股网编辑部",
+   "publishedAt": "2026-12-05T15:30+08:00",
+   "excerpt": "发行节奏、行业分布与破发率的三条曲线，拼出了监管对融资端的真实态度。一级市场的冷热，往往是二级市场政策的风向标。",
+   "tags": [
+    "IPO",
+    "再融资",
+    "一级市场"
+   ],
+   "readMinutes": 3,
+   "views": 8172,
+   "url": "/article/a88"
+  },
+  {
+   "slug": "a87",
+   "title": "投资课堂｜市盈率为什么会骗人：周期股估值的三个陷阱",
+   "category": "edu",
+   "author": "editorial",
+   "authorName": "华股网编辑部",
+   "publishedAt": "2026-12-05T13:00+08:00",
+   "excerpt": "周期股低点市盈率反而高，高点市盈率反而低。用成长股的估值框架看周期股，是散户亏钱最常见的方式之一。",
+   "tags": [
+    "估值",
+    "周期股",
+    "投资课堂"
+   ],
+   "readMinutes": 3,
+   "views": 61505,
+   "url": "/article/a87"
+  },
+  {
+   "slug": "a86",
+   "title": "日元套息交易平仓余波：对港股与A股的传导还剩多少",
+   "category": "global",
+   "author": "gaoheming",
+   "authorName": "高鹤鸣",
+   "publishedAt": "2026-12-05T09:40+08:00",
+   "excerpt": "套息平仓最恐慌的阶段已经过去，但日元升值周期未完，资金回流的第二波影响会落在高估值成长与新兴市场债券上。",
+   "tags": [
+    "日元",
+    "套息交易",
+    "全球资金"
+   ],
+   "readMinutes": 3,
+   "views": 53886,
+   "url": "/article/a86"
+  },
+  {
+   "slug": "a85",
+   "title": "回购潮里的门道：注销式回购才是股东友好的那一种",
+   "category": "company",
+   "author": "shenqinan",
+   "authorName": "沈其南",
+   "publishedAt": "2026-12-04T16:10+08:00",
+   "excerpt": "同样金额回购，注销和用于股权激励的含义天差地别。三张报表的变化告诉你，哪些回购是真金白银回报股东，哪些是左手倒右手。",
+   "tags": [
+    "回购",
+    "注销",
+    "股东回报"
+   ],
+   "readMinutes": 3,
+   "views": 46267,
+   "url": "/article/a85"
+  },
+  {
+   "slug": "a84",
+   "title": "成交额2万亿常态化之后：存量博弈的新形态",
+   "category": "strategy",
+   "author": "linwangshu",
+   "authorName": "林望舒",
+   "publishedAt": "2026-12-04T13:50+08:00",
+   "excerpt": "成交持续放大不是简单的牛熊信号，而是市场结构变化的结果。ETF承接、量化换手与两融增量，三股力量重塑了波动的形态。",
+   "tags": [
+    "成交额",
+    "市场结构",
+    "资金"
+   ],
+   "readMinutes": 3,
+   "views": 38648,
+   "url": "/article/a84"
+  },
+  {
+   "slug": "a83",
+   "title": "红利策略降温了吗：股息率、拥挤度与三个检验信号",
+   "category": "fund",
+   "author": "xuqinghe",
+   "authorName": "许清和",
+   "publishedAt": "2026-12-04T09:30+08:00",
+   "excerpt": "高股息板块经历一轮上涨后，部分品种股息率优势收窄。判断策略是否拥挤，看股债性价比、成交占比和融资余额三个信号就够了。",
+   "tags": [
+    "红利策略",
+    "高股息",
+    "拥挤度"
+   ],
+   "readMinutes": 3,
+   "views": 13981,
+   "url": "/article/a83"
+  },
+  {
+   "slug": "a82",
+   "title": "创新药出海BD井喷：一笔授权到底值多少钱",
+   "category": "industry",
+   "author": "guqing",
+   "authorName": "顾青",
+   "publishedAt": "2026-12-03T16:40+08:00",
+   "excerpt": "今年的对外授权交易数量和首付款规模都在刷新纪录，但里程碑条款的水分差异巨大。学会拆解授权合同，才能分辨真金白银和纸面富贵。",
+   "tags": [
+    "创新药",
+    "出海授权",
+    "BD交易"
+   ],
+   "readMinutes": 3,
+   "views": 6362,
+   "url": "/article/a82"
+  },
+  {
+   "slug": "a81",
+   "title": "社融与信贷的11月读数：结构比总量更诚实",
+   "category": "macro",
+   "author": "zhouzhenghong",
+   "authorName": "周正弘",
+   "publishedAt": "2026-12-03T14:20+08:00",
+   "excerpt": "总量数据平淡的月份，往往藏着最值得读的结构信息。企业中长期贷款与票据冲量的比例，是判断实体融资需求最直接的证据。",
+   "tags": [
+    "社融",
+    "信贷",
+    "货币"
+   ],
+   "readMinutes": 3,
+   "views": 76743,
+   "url": "/article/a81"
+  },
+  {
+   "slug": "a80",
+   "title": "北向资金行业流向年度盘点：外资在悄悄换仓什么",
+   "category": "data",
+   "author": "editorial",
+   "authorName": "华股网编辑部",
+   "publishedAt": "2026-12-03T10:00+08:00",
+   "excerpt": "全年数据看，外资对传统消费的配置持续降权重，对电力设备与创新药的持仓占比明显抬升。换仓比流入流出更值得研究。",
+   "tags": [
+    "北向资金",
+    "外资",
+    "行业配置"
+   ],
+   "readMinutes": 3,
+   "views": 69124,
+   "url": "/article/a80"
+  },
+  {
+   "slug": "a79",
+   "title": "会议落地后的政策真空期：仓位该进攻还是防守",
+   "category": "strategy",
+   "author": "linwangshu",
+   "authorName": "林望舒",
+   "publishedAt": "2026-12-02T16:30+08:00",
+   "excerpt": "重磅会议定调之后，市场进入缺乏新催化的真空期。历史统计显示真空期不是卖出理由，但仓位结构比方向判断更决定结局。",
+   "tags": [
+    "政策真空期",
+    "仓位",
+    "节奏"
+   ],
+   "readMinutes": 3,
+   "views": 34904,
+   "url": "/article/a79"
+  },
+  {
+   "slug": "a78",
+   "title": "投资课堂｜ETF的申赎机制，看懂溢价从哪来",
+   "category": "edu",
+   "author": "editorial",
+   "authorName": "华股网编辑部",
+   "publishedAt": "2026-12-02T13:10+08:00",
+   "excerpt": "同一只ETF，场内价格为什么会偏离净值？套利者的申赎通道如何工作？弄懂这套机制，你就躲开了80%的韭菜坑。",
+   "tags": [
+    "ETF",
+    "投资课堂",
+    "套利机制"
+   ],
+   "readMinutes": 3,
+   "views": 42523,
+   "url": "/article/a78"
+  },
+  {
+   "slug": "a77",
+   "title": "应收账款增速连续两季跑赢营收：哪些公司该警惕",
+   "category": "company",
+   "author": "shenqinan",
+   "authorName": "沈其南",
+   "publishedAt": "2026-12-02T09:50+08:00",
+   "excerpt": "收入在涨、应收涨得更快，意味着增长的质量在稀释。三季报里这个剪刀差超过20个百分点的公司，值得逐一过一遍账龄。",
+   "tags": [
+    "财报",
+    "应收账款",
+    "现金流"
+   ],
+   "readMinutes": 3,
+   "views": 19666,
+   "url": "/article/a77"
+  },
+  {
+   "slug": "a76",
+   "title": "美联储12月议息前瞻：降息路径的三种情形",
+   "category": "global",
+   "author": "gaoheming",
+   "authorName": "高鹤鸣",
+   "publishedAt": "2026-12-01T16:00+08:00",
+   "excerpt": "点阵图与市场定价之间的分歧，是每次议息周最大的波动源。把三种情形对A股和港股的传导路径先推演好，比临场应对从容得多。",
+   "tags": [
+    "美联储",
+    "议息会议",
+    "全球资金"
+   ],
+   "readMinutes": 3,
+   "views": 27285,
+   "url": "/article/a76"
+  },
+  {
+   "slug": "a75",
+   "title": "年末基金排名战：锁仓效应如何影响你的持仓",
+   "category": "fund",
+   "author": "xuqinghe",
+   "authorName": "许清和",
+   "publishedAt": "2026-12-01T13:20+08:00",
+   "excerpt": "最后一个月，基金经理的调仓动机从收益最大化变成排名保卫或冲刺。理解这种激励错位，散户才能避开年末最拥挤的交易。",
+   "tags": [
+    "基金排名",
+    "年末行情",
+    "持有人体验"
+   ],
+   "readMinutes": 3,
+   "views": 4428,
+   "url": "/article/a75"
+  },
+  {
+   "slug": "a74",
+   "title": "电力设备出海：变压器订单排到两年后的背后",
+   "category": "industry",
+   "author": "guqing",
+   "authorName": "顾青",
+   "publishedAt": "2026-12-01T09:40+08:00",
+   "excerpt": "海外电网改造叠加AI数据中心用电激增，变压器供需缺口短期内看不到闭合的迹象。但出海的利润 elasticity 和关税风险同样真实。",
+   "tags": [
+    "电力设备",
+    "出海",
+    "变压器"
+   ],
+   "readMinutes": 3,
+   "views": 12047,
+   "url": "/article/a74"
+  },
+  {
+   "slug": "a73",
+   "title": "年报前瞻季：三个先行指标教你提前看懂业绩",
+   "category": "data",
+   "author": "editorial",
+   "authorName": "华股网编辑部",
+   "publishedAt": "2026-11-30T17:00+08:00",
+   "excerpt": "等年报出来再看业绩就晚了。预收款、开工率与产业链价格，这三个先行指标能帮你把业绩轮廓拼出七成。",
+   "tags": [
+    "年报前瞻",
+    "业绩",
+    "数据方法"
+   ],
+   "readMinutes": 3,
+   "views": 67190,
+   "url": "/article/a73"
+  },
+  {
+   "slug": "a72",
+   "title": "11月PMI三个读数：制造业回升的成色还要看内需",
+   "category": "macro",
+   "author": "zhouzhenghong",
+   "authorName": "周正弘",
+   "publishedAt": "2026-11-30T14:10+08:00",
+   "excerpt": "新订单与生产指数双双回到扩张区间，但新出口订单的回落提醒我们，这轮补库动能的可持续性取决于内需修复的深度。",
+   "tags": [
+    "PMI",
+    "宏观数据",
+    "内需"
+   ],
+   "readMinutes": 3,
+   "views": 74809,
+   "url": "/article/a72"
+  },
+  {
+   "slug": "a71",
+   "title": "融资保证金降档首日复盘：杠杆资金到底进来了多少",
+   "category": "strategy",
+   "author": "linwangshu",
+   "authorName": "林望舒",
+   "publishedAt": "2026-11-30T09:30+08:00",
+   "excerpt": "新比例生效的第一个交易日，两融余额增幅低于市场预期。观望不等于缺席，真正的增量往往在第三、四个交易日才显形。",
+   "tags": [
+    "两融",
+    "杠杆资金",
+    "盘面复盘"
+   ],
+   "readMinutes": 3,
+   "views": 51952,
+   "url": "/article/a71"
+  },
+  {
    "slug": "a70",
    "title": "12月的日历效应：跨年行情历史上赢面有多大",
    "category": "data",
@@ -1192,5 +2892,5 @@
    "url": "/article/a01"
   }
  ],
- "at": 1795969254082
+ "at": 1797680133671
 }
