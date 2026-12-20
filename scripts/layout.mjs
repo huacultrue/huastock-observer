@@ -2,6 +2,8 @@ import { CATEGORIES, CATEGORY_MAP } from "../data/categories.mjs";
 
 const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const SITE = { name: "华股网", en: "HUASTOCK.COM", url: "https://www.huastock.com", desc: "A股财经资讯、解盘视频与投资者问答社区" };
+/* 样式版本号：改动 main.css 后递增，避免浏览器/CDN 命中旧缓存 */
+const CSSV = "20261220-a";
 
 export const fmtDate = (iso) => {
   const d = new Date(new Date(iso).getTime() + 8 * 3600 * 1000);
@@ -33,6 +35,7 @@ export function head(opts = {}) {
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
+<script>document.documentElement.classList.add("js")</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${title}</title>
 <meta name="description" content="${desc}">
@@ -47,7 +50,7 @@ export function head(opts = {}) {
 <link rel="icon" type="image/svg+xml" href="/assets/img/logo-mark.svg">
 <link rel="apple-touch-icon" href="/assets/img/icon-192.png">
 <link rel="manifest" href="/site.webmanifest">
-<link rel="stylesheet" href="/assets/css/main.css">
+<link rel="stylesheet" href="/assets/css/main.css?v=${CSSV}">
 ${opts.jsonLd || ""}
 </head>
 <body>

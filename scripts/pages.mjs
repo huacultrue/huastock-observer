@@ -167,7 +167,7 @@ export function articlePage(a, related, prev, next, comments) {
         <div><div class="nm">${esc(a.authorInfo.name)}<span>${esc(a.authorInfo.role)}</span></div><p>${esc(a.authorInfo.bio)}</p></div>
       </div>
     </article>
-    <div style="display:flex;justify-content:space-between;gap:12px;max-width:860px;margin-top:14px" class="art-nav">
+    <div style="display:flex;justify-content:space-between;gap:12px;max-width:860px;margin:14px auto 0" class="art-nav">
       ${prev ? `<a class="btn ghost sm" href="${prev.url}">« ${esc(prev.title.slice(0, 18))}…</a>` : "<span></span>"}
       ${next ? `<a class="btn ghost sm" href="${next.url}">${esc(next.title.slice(0, 18))}… »</a>` : "<span></span>"}
     </div>
@@ -185,7 +185,7 @@ export function articlePage(a, related, prev, next, comments) {
       </form>
       <div id="comment-list">${comments.length ? comments.map((cm) => commentItem(cm)).join("") : '<div class="empty-tip">还没有读者留言，来抢沙发。</div>'}</div>
     </section>
-    <section class="section" style="max-width:860px">
+    <section class="section" style="max-width:860px;margin-left:auto;margin-right:auto">
       ${secHead("相关阅读", "RELATED", "")}
       <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px">
       ${related.map((r) => `<div class="sub-story" style="flex-direction:column;padding:16px"><h3 style="font-size:15px"><a href="${r.url}">${esc(r.title)}</a></h3><p style="margin-top:6px">${esc(r.excerpt.slice(0, 60))}…</p></div>`).join("")}
